@@ -33,15 +33,11 @@ class AuthController extends GetxController {
     // Simulate API call
     Future.delayed(const Duration(seconds: 1), () {
       isLoading.value = false;
-      Get.toNamed(Routes.OTP);
+      Get.toNamed(Routes.OTP, arguments: {'source': 'auth'});
     });
   }
 
   void goToSignUp() {
-    Get.snackbar(
-      'Sign Up',
-      'Sign up functionality coming soon',
-      snackPosition: SnackPosition.BOTTOM,
-    );
+    Get.toNamed(Routes.ROLE_SELECTION);
   }
 }

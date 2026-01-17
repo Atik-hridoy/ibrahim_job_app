@@ -44,9 +44,9 @@ class OnboardingView extends GetView<OnboardingController> {
                             begin: const Alignment(0.00, 1.00),
                             end: const Alignment(0, -1),
                             colors: [
-                              Colors.black.withOpacity(0.9),
+                              Colors.black.withValues(alpha: 0.9),
                               Colors.black,
-                              Colors.black.withOpacity(0),
+                              Colors.black.withValues(alpha: 0),
                             ],
                           ),
                         ),

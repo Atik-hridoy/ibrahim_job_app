@@ -20,7 +20,7 @@ class PageIndicator extends StatelessWidget {
           width: isActive ? 32 : 8,
           height: 6,
           decoration: ShapeDecoration(
-            color: Colors.white.withOpacity(isActive ? 1.0 : 0.4),
+            color: Colors.white.withValues(alpha: isActive ? 1.0 : 0.4),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(33554400),
             ),

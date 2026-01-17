@@ -17,10 +17,23 @@ class OtpController extends GetxController {
   final isLoading = false.obs;
   final resendTimer = 56.obs;
   Timer? _timer;
+  final source = 'auth'.obs; // 'auth' for sign in, 'signup' for sign up
+  final role = ''.obs; // User role from signup
 
   @override
   void onInit() {
     super.onInit();
+    // Get source and role from arguments
+    if (Get.arguments != null) {
+      if (Get.arguments['source'] != null) {
+        source.value = Get.arguments['source'];
+      }
+      if (Get.arguments['role'] != null) {
+        role.value = Get.arguments['role'];
+      }
+    }
+    // Debug: Print received values
+    print('OTP Controller - Source: ${source.value}, Role: ${role.value}');
     startResendTimer();
   }
 
@@ -80,7 +93,27 @@ class OtpController extends GetxController {
     // Simulate API call
     Future.delayed(const Duration(seconds: 1), () {
       isLoading.value = false;
-      Get.offAllNamed(Routes.HOME);
+      
+      // Debug: Print navigation decision
+      print('Verifying OTP - Source: ${source.value}, Role: ${role.value}');
+      
+      // Navigate based on source
+      if (source.value == 'signup') {
+        // For signup, navigate based on role
+        if (role.value == 'job_seeker') {
+          print('Navigating to DOCUMENT_UPLOAD (3 fields)');
+          // Job seeker goes to document upload with certificate (3 fields)
+          Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
+        } else {
+          print('Navigating to BUSINESS_DOCUMENT_UPLOAD (2 fields)');
+          // Business owner goes to document upload without certificate (2 fields)
+          Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+        }
+      } else {
+        print('Navigating to HOME');
+        // For sign in, navigate to home
+        Get.offAllNamed(Routes.HOME);
+      }
     });
   }
 

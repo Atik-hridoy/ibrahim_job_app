@@ -5,8 +5,18 @@ import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/auth/bindings/auth_binding.dart';
 import '../modules/auth/views/auth_view.dart';
+import '../modules/role_selection/bindings/role_selection_binding.dart';
+import '../modules/role_selection/views/role_selection_view.dart';
+import '../modules/signup/bindings/signup_binding.dart';
+import '../modules/signup/views/signup_view.dart';
 import '../modules/otp/bindings/otp_binding.dart';
 import '../modules/otp/views/otp_view.dart';
+import '../modules/document_upload/bindings/document_upload_binding.dart';
+import '../modules/document_upload/views/document_upload_view.dart';
+import '../modules/business_document_upload/bindings/business_document_upload_binding.dart';
+import '../modules/business_document_upload/views/business_document_upload_view.dart';
+import '../modules/select_category/bindings/select_category_binding.dart';
+import '../modules/select_category/views/select_category_view.dart';
 import '../modules/home/bindings/home_binding.dart';
 import '../modules/home/views/home_view.dart';
 import '../modules/profile/bindings/profile_binding.dart';
@@ -38,9 +48,34 @@ class AppPages {
       binding: AuthBinding(),
     ),
     GetPage(
+      name: _Paths.ROLE_SELECTION,
+      page: () => const RoleSelectionView(),
+      binding: RoleSelectionBinding(),
+    ),
+    GetPage(
+      name: _Paths.SIGNUP,
+      page: () => const SignupView(),
+      binding: SignupBinding(),
+    ),
+    GetPage(
       name: _Paths.OTP,
       page: () => const OtpView(),
       binding: OtpBinding(),
+    ),
+    GetPage(
+      name: _Paths.DOCUMENT_UPLOAD,
+      page: () => const DocumentUploadView(),
+      binding: DocumentUploadBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_DOCUMENT_UPLOAD,
+      page: () => const BusinessDocumentUploadView(),
+      binding: BusinessDocumentUploadBinding(),
+    ),
+    GetPage(
+      name: _Paths.SELECT_CATEGORY,
+      page: () => const SelectCategoryView(),
+      binding: SelectCategoryBinding(),
     ),
     GetPage(
       name: _Paths.HOME,

@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import '../controllers/otp_controller.dart';
 import '../widgets/otp_input_field.dart';
+import '../../../core/utils/assets.dart';
 
 class OtpView extends GetView<OtpController> {
   const OtpView({super.key});
@@ -41,7 +42,7 @@ class OtpView extends GetView<OtpController> {
                   ),
                   child: Icon(
                     Icons.arrow_back,
-                    color: Color(0xFF3164E6),
+                    color: Colors.black,
                     size: 20,
                   ),
                 ),
@@ -54,7 +55,7 @@ class OtpView extends GetView<OtpController> {
               top: 265.52,
               child: Column(
                 children: [
-                  // Icon
+                  // Logo
                   Container(
                     width: 64,
                     height: 64,
@@ -64,10 +65,21 @@ class OtpView extends GetView<OtpController> {
                         borderRadius: BorderRadius.circular(16),
                       ),
                     ),
-                    child: Icon(
-                      Icons.lock_outline,
-                      color: Colors.white,
-                      size: 32,
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(16),
+                      child: Image.asset(
+                        Assets.logo,
+                        width: 64,
+                        height: 64,
+                        fit: BoxFit.cover,
+                        errorBuilder: (context, error, stackTrace) {
+                          return Icon(
+                            Icons.lock_outline,
+                            color: Colors.white,
+                            size: 32,
+                          );
+                        },
+                      ),
                     ),
                   ),
                   const SizedBox(height: 24),
@@ -142,9 +154,7 @@ class OtpView extends GetView<OtpController> {
                             '${controller.resendTimer.value}s',
                             textAlign: TextAlign.center,
                             style: TextStyle(
-                              color: controller.resendTimer.value == 0
-                                  ? Color(0xFF56B1F1)
-                                  : Color(0xFF4A5565),
+                              color: Color(0xFF56B1F1),
                               fontSize: 14,
                               fontFamily: 'Arial',
                               fontWeight: FontWeight.w700,

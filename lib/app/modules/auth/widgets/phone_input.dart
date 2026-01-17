@@ -38,28 +38,30 @@ class PhoneInput extends GetView<AuthController> {
               ),
               child: CountryCodePicker(
                 onChanged: (country) {
-                  controller.updateCountryCode(
-                    country.dialCode ?? '+1',
-                    country.flagUri ?? '🇺🇸',
-                  );
+                  if (country.dialCode != null) {
+                    controller.updateCountryCode(
+                      country.dialCode!,
+                      country.flagUri ?? '🇺🇸',
+                    );
+                  }
                 },
                 initialSelection: 'US',
-                favorite: ['+1', 'US', '+880', 'BD'],
+                favorite: const ['+1', 'US', '+880', 'BD'],
                 showCountryOnly: false,
                 showOnlyCountryWhenClosed: false,
                 alignLeft: false,
                 padding: EdgeInsets.zero,
-                textStyle: TextStyle(
+                textStyle: const TextStyle(
                   color: Color(0xFF101727),
                   fontSize: 16,
                   fontFamily: 'Arial',
                   fontWeight: FontWeight.w400,
                 ),
-                dialogTextStyle: TextStyle(
+                dialogTextStyle: const TextStyle(
                   fontSize: 16,
                   fontFamily: 'Arial',
                 ),
-                searchDecoration: InputDecoration(
+                searchDecoration: const InputDecoration(
                   hintText: 'Search country',
                   border: OutlineInputBorder(),
                 ),
@@ -83,13 +85,13 @@ class PhoneInput extends GetView<AuthController> {
                   child: TextField(
                     controller: controller.phoneController,
                     keyboardType: TextInputType.phone,
-                    style: TextStyle(
+                    style: const TextStyle(
                       color: Color(0xFF101727),
                       fontSize: 16,
                       fontFamily: 'Arial',
                       fontWeight: FontWeight.w400,
                     ),
-                    decoration: InputDecoration(
+                    decoration: const InputDecoration(
                       hintText: '(555) 000-0000',
                       hintStyle: TextStyle(
                         color: Color(0x7F111726),
