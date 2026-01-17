@@ -11,6 +11,7 @@ abstract class Routes {
   static const DOCUMENT_UPLOAD = _Paths.DOCUMENT_UPLOAD;
   static const BUSINESS_DOCUMENT_UPLOAD = _Paths.BUSINESS_DOCUMENT_UPLOAD;
   static const SELECT_CATEGORY = _Paths.SELECT_CATEGORY;
+  static const PENDING_APPROVAL = _Paths.PENDING_APPROVAL;
   static const HOME = _Paths.HOME;
   static const PROFILE = _Paths.PROFILE;
   static const JOBS = _Paths.JOBS;
@@ -27,6 +28,7 @@ abstract class _Paths {
   static const DOCUMENT_UPLOAD = '/document-upload';
   static const BUSINESS_DOCUMENT_UPLOAD = '/business-document-upload';
   static const SELECT_CATEGORY = '/select-category';
+  static const PENDING_APPROVAL = '/pending-approval';
   static const HOME = '/home';
   static const PROFILE = '/profile';
   static const JOBS = '/jobs';

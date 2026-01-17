@@ -19,113 +19,144 @@ class SelectCategoryView extends GetView<SelectCategoryController> {
     );
 
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: const Color(0xFFF8F9FA),
       body: Column(
         children: [
-          // Header
-          Container(
-            width: double.infinity,
-            height: 80,
-            padding: const EdgeInsets.only(left: 24),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              boxShadow: [
-                BoxShadow(
-                  color: Color(0x3F000000),
-                  blurRadius: 4,
-                  offset: Offset(0, 4),
-                ),
-              ],
-            ),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Select Category',
-                  style: TextStyle(
-                    color: Color(0xFF101727),
-                    fontSize: 18,
-                    fontFamily: 'Arial',
-                    fontWeight: FontWeight.w700,
-                    height: 1.50,
-                  ),
-                ),
-                const SizedBox(height: 5),
-                Text(
-                  'What kind of work are you looking for?',
-                  style: TextStyle(
-                    color: Color(0xFF697282),
-                    fontSize: 12,
-                    fontFamily: 'Arial',
-                    fontWeight: FontWeight.w400,
-                    height: 1.50,
-                    letterSpacing: -0.12,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          // Category Grid
           Expanded(
             child: SingleChildScrollView(
-              padding: const EdgeInsets.all(24),
-              child: Obx(
-                () => Wrap(
-                  spacing: 16,
-                  runSpacing: 16,
-                  children: controller.categories.map((category) {
-                    return CategoryCard(
-                      title: category['title']!,
-                      icon: category['icon']!,
-                      isSelected: controller.selectedCategory.value ==
-                          category['title'],
-                      onTap: () => controller.selectCategory(category['title']!),
-                    );
-                  }).toList(),
-                ),
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const SizedBox(height: 40),
+                  const Text(
+                    'Select Category',
+                    style: TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.black,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  const Text(
+                    'What kind of work are you looking for?',
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: Colors.grey,
+                    ),
+                  ),
+                  const SizedBox(height: 30),
+                  Obx(
+                    () => Column(
+                      children: [
+                        Row(
+                          children: [
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.restaurant_outlined,
+                                label: 'Waiter',
+                                isSelected:
+                                    controller.selectedCategory.value == 'Waiter',
+                                onTap: () => controller.selectCategory('Waiter'),
+                              ),
+                            ),
+                            const SizedBox(width: 15),
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.healing_outlined,
+                                label: 'Nursing assistant',
+                                isSelected: controller.selectedCategory.value ==
+                                    'Nursing assistant',
+                                onTap: () =>
+                                    controller.selectCategory('Nursing assistant'),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 15),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.cleaning_services_outlined,
+                                label: 'Cleaning',
+                                isSelected: controller.selectedCategory.value ==
+                                    'Cleaning',
+                                onTap: () =>
+                                    controller.selectCategory('Cleaning'),
+                              ),
+                            ),
+                            const SizedBox(width: 15),
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.shield_outlined,
+                                label: 'Security Guard',
+                                isSelected: controller.selectedCategory.value ==
+                                    'Security Guard',
+                                onTap: () =>
+                                    controller.selectCategory('Security Guard'),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 15),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.restaurant_menu_outlined,
+                                label: 'Cook/Chef',
+                                isSelected: controller.selectedCategory.value ==
+                                    'Cook/Chef',
+                                onTap: () =>
+                                    controller.selectCategory('Cook/Chef'),
+                              ),
+                            ),
+                            const SizedBox(width: 15),
+                            Expanded(
+                              child: CategoryCard(
+                                icon: Icons.medical_services_outlined,
+                                label: 'Hospice Care\nCaregiver',
+                                isSelected: controller.selectedCategory.value ==
+                                    'Hospice Care\nCaregiver',
+                                onTap: () => controller
+                                    .selectCategory('Hospice Care\nCaregiver'),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 20),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
           ),
-          // Continue Button
           Padding(
-            padding: const EdgeInsets.all(25),
-            child: GestureDetector(
-              onTap: controller.continueToHome,
-              child: Container(
-                width: double.infinity,
-                height: 48,
-                decoration: ShapeDecoration(
-                  color: Color(0xFF3164E6),
+            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 46),
+            child: SizedBox(
+              width: double.infinity,
+              height: 50,
+              child: ElevatedButton(
+                onPressed: () {
+                  if (Get.isRegistered<SelectCategoryController>()) {
+                    controller.continueToHome();
+                  }
+                },
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: const Color(0xFF4267F5),
                   shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: BorderRadius.circular(8),
                   ),
-                  shadows: [
-                    BoxShadow(
-                      color: Color(0x19000000),
-                      blurRadius: 6,
-                      offset: Offset(0, 4),
-                      spreadRadius: -4,
-                    ),
-                    BoxShadow(
-                      color: Color(0x19000000),
-                      blurRadius: 15,
-                      offset: Offset(0, 10),
-                      spreadRadius: -3,
-                    ),
-                  ],
+                  elevation: 0,
                 ),
-                child: Center(
-                  child: Text(
-                    'Continue',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 16,
-                      fontFamily: 'Arial',
-                      fontWeight: FontWeight.w700,
-                      height: 1.50,
-                    ),
+                child: const Text(
+                  'Continue',
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
+                    color: Colors.white,
                   ),
                 ),
               ),

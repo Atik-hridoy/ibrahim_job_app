@@ -27,6 +27,6 @@ class SelectCategoryController extends GetxController {
       return;
     }
 
-    Get.offAllNamed(Routes.HOME);
+    Get.offAllNamed(Routes.PENDING_APPROVAL);
   }
 }

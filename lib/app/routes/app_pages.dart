@@ -17,6 +17,8 @@ import '../modules/business_document_upload/bindings/business_document_upload_bi
 import '../modules/business_document_upload/views/business_document_upload_view.dart';
 import '../modules/select_category/bindings/select_category_binding.dart';
 import '../modules/select_category/views/select_category_view.dart';
+import '../modules/pending_approval/bindings/pending_approval_binding.dart';
+import '../modules/pending_approval/views/pending_approval_view.dart';
 import '../modules/home/bindings/home_binding.dart';
 import '../modules/home/views/home_view.dart';
 import '../modules/profile/bindings/profile_binding.dart';
@@ -76,6 +78,11 @@ class AppPages {
       name: _Paths.SELECT_CATEGORY,
       page: () => const SelectCategoryView(),
       binding: SelectCategoryBinding(),
+    ),
+    GetPage(
+      name: _Paths.PENDING_APPROVAL,
+      page: () => const PendingApprovalView(),
+      binding: PendingApprovalBinding(),
     ),
     GetPage(
       name: _Paths.HOME,

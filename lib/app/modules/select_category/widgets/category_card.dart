@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 
 class CategoryCard extends StatelessWidget {
-  final String title;
-  final String icon;
+  final IconData icon;
+  final String label;
   final bool isSelected;
   final VoidCallback onTap;
 
   const CategoryCard({
     super.key,
-    required this.title,
     required this.icon,
+    required this.label,
     required this.isSelected,
     required this.onTap,
   });
@@ -19,35 +19,31 @@ class CategoryCard extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        width: 183,
-        height: 140,
-        decoration: ShapeDecoration(
-          color: isSelected ? Color(0xFFECF1FD) : Color(0xFFF9FAFB),
-          shape: RoundedRectangleBorder(
-            side: BorderSide(
-              width: 1.22,
-              color: isSelected ? Color(0xFFDBEAFE) : Color(0xFFF2F4F6),
-            ),
-            borderRadius: BorderRadius.circular(16),
+        height: 120,
+        decoration: BoxDecoration(
+          color: isSelected ? const Color(0xFFE8EEFF) : Colors.white,
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(
+            color: isSelected ? const Color(0xFF4267F5) : Colors.transparent,
+            width: 1.5,
           ),
         ),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text(
+            Icon(
               icon,
-              style: TextStyle(fontSize: 32),
+              size: 32,
+              color: isSelected ? const Color(0xFF4267F5) : Colors.black54,
             ),
             const SizedBox(height: 12),
             Text(
-              title,
+              label,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: isSelected ? Color(0xFF3164E6) : Color(0xFF495565),
-                fontSize: 14,
-                fontFamily: 'Inter',
-                fontWeight: FontWeight.w500,
-                height: 1.43,
+                fontSize: 13,
+                color: isSelected ? const Color(0xFF4267F5) : Colors.black87,
+                fontWeight: isSelected ? FontWeight.w600 : FontWeight.normal,
               ),
             ),
           ],
