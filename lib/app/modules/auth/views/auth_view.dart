@@ -1,0 +1,60 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:get/get.dart';
+import '../controllers/auth_controller.dart';
+import '../widgets/auth_header.dart';
+import '../widgets/phone_input.dart';
+import '../widgets/continue_button.dart';
+import '../widgets/signup_link.dart';
+
+class AuthView extends GetView<AuthController> {
+  const AuthView({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    // Set status bar to white background with dark icons
+    SystemChrome.setSystemUIOverlayStyle(
+      const SystemUiOverlayStyle(
+        statusBarColor: Colors.white,
+        statusBarIconBrightness: Brightness.dark,
+        systemNavigationBarColor: Colors.white,
+        systemNavigationBarIconBrightness: Brightness.dark,
+      ),
+    );
+
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: Container(
+        color: Colors.white,
+        child: Stack(
+          children: [
+            // Main content
+            Positioned(
+              left: 25,
+              right: 25,
+              top: 280,
+              child: Column(
+                children: [
+                  const AuthHeader(),
+                  const SizedBox(height: 32),
+                  PhoneInput(),
+                  const SizedBox(height: 17),
+                  ContinueButton(),
+                ],
+              ),
+            ),
+            // Sign up link
+            Positioned(
+              left: 0,
+              right: 0,
+              bottom: 80,
+              child: Center(
+                child: SignupLink(),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
