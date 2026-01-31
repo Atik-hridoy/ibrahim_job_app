@@ -110,9 +110,9 @@ class OtpController extends GetxController {
           Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
         }
       } else {
-        print('Navigating to HOME');
-        // For sign in, navigate to home
-        Get.offAllNamed(Routes.HOME);
+        print('Navigating to JOB_SEEKER_HOME');
+        // For sign in, navigate to job seeker home
+        Get.offAllNamed(Routes.JOB_SEEKER_HOME);
       }
     });
   }

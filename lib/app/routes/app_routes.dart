@@ -13,6 +13,15 @@ abstract class Routes {
   static const SELECT_CATEGORY = _Paths.SELECT_CATEGORY;
   static const PENDING_APPROVAL = _Paths.PENDING_APPROVAL;
   static const HOME = _Paths.HOME;
+  static const JOB_SEEKER_HOME = _Paths.JOB_SEEKER_HOME;
+  static const BUSINESS_OWNER_MAIN = _Paths.BUSINESS_OWNER_MAIN;
+  static const BUSINESS_OWNER_HOME = _Paths.BUSINESS_OWNER_HOME;
+  static const BUSINESS_OWNER_MY_JOBS = _Paths.BUSINESS_OWNER_MY_JOBS;
+  static const BUSINESS_OWNER_INBOX = _Paths.BUSINESS_OWNER_INBOX;
+  static const BUSINESS_OWNER_PROFILE = _Paths.BUSINESS_OWNER_PROFILE;
+  static const BUSINESS_OWNER_CHAT = _Paths.BUSINESS_OWNER_CHAT;
+  static const BUSINESS_OWNER_POST_JOB = _Paths.BUSINESS_OWNER_POST_JOB;
+  static const BUSINESS_OWNER_TODAYS_WORK = _Paths.BUSINESS_OWNER_TODAYS_WORK;
   static const PROFILE = _Paths.PROFILE;
   static const JOBS = _Paths.JOBS;
 }
@@ -30,6 +39,15 @@ abstract class _Paths {
   static const SELECT_CATEGORY = '/select-category';
   static const PENDING_APPROVAL = '/pending-approval';
   static const HOME = '/home';
+  static const JOB_SEEKER_HOME = '/job-seeker-home';
+  static const BUSINESS_OWNER_MAIN = '/business-owner-main';
+  static const BUSINESS_OWNER_HOME = '/business-owner-home';
+  static const BUSINESS_OWNER_MY_JOBS = '/business-owner-my-jobs';
+  static const BUSINESS_OWNER_INBOX = '/business-owner-inbox';
+  static const BUSINESS_OWNER_PROFILE = '/business-owner-profile';
+  static const BUSINESS_OWNER_CHAT = '/business-owner-chat';
+  static const BUSINESS_OWNER_POST_JOB = '/business-owner-post-job';
+  static const BUSINESS_OWNER_TODAYS_WORK = '/business-owner-todays-work';
   static const PROFILE = '/profile';
   static const JOBS = '/jobs';
 }

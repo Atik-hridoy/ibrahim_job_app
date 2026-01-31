@@ -52,7 +52,7 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
             Positioned(
               left: 168.50,
               top: 125,
-              child: Container(
+              child: SizedBox(
                 width: 90,
                 height: 58,
                 child: Image.asset(

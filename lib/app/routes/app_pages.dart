@@ -19,19 +19,24 @@ import '../modules/select_category/bindings/select_category_binding.dart';
 import '../modules/select_category/views/select_category_view.dart';
 import '../modules/pending_approval/bindings/pending_approval_binding.dart';
 import '../modules/pending_approval/views/pending_approval_view.dart';
-import '../modules/home/bindings/home_binding.dart';
-import '../modules/home/views/home_view.dart';
 import '../modules/profile/bindings/profile_binding.dart';
 import '../modules/profile/views/profile_view.dart';
-import '../modules/jobs/bindings/jobs_binding.dart';
-import '../modules/jobs/views/jobs_view.dart';
-
+// import '../modules/job_seeker/home/bindings/job_seeker_home_binding.dart';
+// import '../modules/job_seeker/home/views/job_seeker_home_view.dart';
+import '../modules/business_owner/main/bindings/business_owner_main_binding.dart';
+import '../modules/business_owner/main/views/business_owner_main_view.dart';
+import '../modules/business_owner/chat/bindings/chat_binding.dart';
+import '../modules/business_owner/chat/views/chat_view.dart';
+import '../modules/business_owner/post_job/bindings/post_job_binding.dart';
+import '../modules/business_owner/post_job/views/post_job_view.dart';
+import '../modules/business_owner/todays_work/bindings/todays_work_binding.dart';
+import '../modules/business_owner/todays_work/views/todays_work_view.dart';
 part 'app_routes.dart';
 
 class AppPages {
   AppPages._();
 
-  static const INITIAL = Routes.SPLASH;
+  static const INITIAL = Routes.BUSINESS_OWNER_MAIN;
 
   static final routes = [
     GetPage(
@@ -84,20 +89,32 @@ class AppPages {
       page: () => const PendingApprovalView(),
       binding: PendingApprovalBinding(),
     ),
-    GetPage(
-      name: _Paths.HOME,
-      page: () => const HomeView(),
-      binding: HomeBinding(),
-    ),
+
     GetPage(
       name: _Paths.PROFILE,
       page: () => const ProfileView(),
       binding: ProfileBinding(),
     ),
+
     GetPage(
-      name: _Paths.JOBS,
-      page: () => const JobsView(),
-      binding: JobsBinding(),
+      name: _Paths.BUSINESS_OWNER_MAIN,
+      page: () => const BusinessOwnerMainView(),
+      binding: BusinessOwnerMainBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_CHAT,
+      page: () => const ChatView(),
+      binding: ChatBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_POST_JOB,
+      page: () => const PostJobView(),
+      binding: PostJobBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_TODAYS_WORK,
+      page: () => const TodaysWorkView(),
+      binding: TodaysWorkBinding(),
     ),
   ];
 }

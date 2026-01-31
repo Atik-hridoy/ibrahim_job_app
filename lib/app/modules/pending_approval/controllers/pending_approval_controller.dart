@@ -5,9 +5,9 @@ class PendingApprovalController extends GetxController {
   @override
   void onInit() {
     super.onInit();
-    // Auto navigate to home after 3 seconds
+    // Auto navigate to job seeker home after 3 seconds
     Future.delayed(const Duration(seconds: 3), () {
-      Get.offAllNamed(Routes.HOME);
+      Get.offAllNamed(Routes.JOB_SEEKER_HOME);
     });
   }
 }

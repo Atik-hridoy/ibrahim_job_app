@@ -33,7 +33,7 @@ class AuthController extends GetxController {
     // Simulate API call
     Future.delayed(const Duration(seconds: 1), () {
       isLoading.value = false;
-      Get.toNamed(Routes.OTP, arguments: {'source': 'auth'});
+      Get.offAllNamed(Routes.BUSINESS_OWNER_MAIN);
     });
   }
 
