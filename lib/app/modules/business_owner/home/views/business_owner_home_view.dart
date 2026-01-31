@@ -137,6 +137,7 @@ class BusinessOwnerHomeView extends GetView<BusinessOwnerHomeController> {
                       activeJobs: controller.activeJobs.value,
                       totalSpent: controller.totalSpent.value,
                       rating: controller.rating.value,
+                      onRatingTap: controller.onRatingTap,
                     ),
                   ),
                 ],

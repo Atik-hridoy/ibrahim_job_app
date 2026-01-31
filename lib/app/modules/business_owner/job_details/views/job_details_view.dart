@@ -116,6 +116,45 @@ class JobDetailsView extends GetView<JobDetailsController> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
+                    // Success Banner
+                    Obx(() => controller.showUpdateBanner.value
+                        ? Container(
+                            margin: const EdgeInsets.only(bottom: 20),
+                            padding: const EdgeInsets.all(17),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFFECFDF3),
+                              borderRadius: BorderRadius.circular(8),
+                              border: Border.all(
+                                  width: 1.22, color: const Color(0xFFBFFCD9)),
+                              boxShadow: const [
+                                BoxShadow(
+                                  color: Color(0x19000000),
+                                  blurRadius: 12,
+                                  offset: Offset(0, 4),
+                                  spreadRadius: 0,
+                                ),
+                              ],
+                            ),
+                            child: Row(
+                              children: [
+                                const Icon(Icons.check_circle,
+                                    size: 20, color: Color(0xFF008A2E)),
+                                const SizedBox(width: 12),
+                                const Text(
+                                  'Job post has been update',
+                                  style: TextStyle(
+                                    color: Color(0xFF008A2E),
+                                    fontSize: 14,
+                                    fontFamily: 'Arial',
+                                    fontWeight: FontWeight.w400,
+                                    height: 1.50,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          )
+                        : const SizedBox.shrink()),
+
                     // Main Info Card
                     Container(
                       padding: const EdgeInsets.all(20),

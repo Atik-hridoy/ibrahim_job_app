@@ -4,12 +4,14 @@ class StatsRow extends StatelessWidget {
   final int activeJobs;
   final double totalSpent;
   final double rating;
+  final VoidCallback? onRatingTap;
 
   const StatsRow({
     super.key,
     required this.activeJobs,
     required this.totalSpent,
     required this.rating,
+    this.onRatingTap,
   });
 
   @override
@@ -25,12 +27,15 @@ class StatsRow extends StatelessWidget {
         _buildStatCard(
           icon: Icons.attach_money,
           label: 'Total Spent',
-          value: '\$${totalSpent.toStringAsFixed(0)}',
+          value: '\${totalSpent.toStringAsFixed(0)}',
         ),
-        _buildStatCard(
-          icon: Icons.star_outline,
-          label: 'Rating',
-          value: rating.toStringAsFixed(1),
+        GestureDetector(
+          onTap: onRatingTap,
+          child: _buildStatCard(
+            icon: Icons.star_outline,
+            label: 'Rating',
+            value: rating.toStringAsFixed(1),
+          ),
         ),
       ],
     );
@@ -57,7 +62,7 @@ class StatsRow extends StatelessWidget {
       padding: const EdgeInsets.all(12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        mainAxisSize: MainAxisSize.min,
         children: [
           Row(
             mainAxisSize: MainAxisSize.min,
@@ -84,15 +89,18 @@ class StatsRow extends StatelessWidget {
               ),
             ],
           ),
+          const Spacer(),
           Text(
             value,
             style: const TextStyle(
               color: Colors.white,
-              fontSize: 22,
+              fontSize: 20,
               fontFamily: 'Arial',
               fontWeight: FontWeight.w700,
-              height: 1.2,
+              height: 1.0,
             ),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
           ),
         ],
       ),

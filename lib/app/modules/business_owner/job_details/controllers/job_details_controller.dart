@@ -4,6 +4,7 @@ import 'package:job_app_by_ibrahim/app/routes/app_pages.dart';
 
 class JobDetailsController extends GetxController {
   late Map<String, dynamic> jobData;
+  final showUpdateBanner = false.obs;
 
   @override
   void onInit() {
@@ -40,18 +41,22 @@ class JobDetailsController extends GetxController {
   }
 
   void viewAssignedWorkers() {
-    Get.snackbar(
-      'Assigned Workers',
-      '${jobData['assignedWorkers']} workers assigned',
-      snackPosition: SnackPosition.BOTTOM,
-    );
+    Get.toNamed(Routes.BUSINESS_OWNER_ASSIGNED_WORKERS);
   }
 
-  void editJob() {
-    Get.toNamed(
+  void editJob() async {
+    final result = await Get.toNamed(
       Routes.BUSINESS_OWNER_POST_JOB,
       arguments: {'isEdit': true, 'jobData': jobData},
     );
+    
+    if (result != null && result['updated'] == true) {
+      showUpdateBanner.value = true;
+      // Hide banner after 3 seconds
+      Future.delayed(const Duration(seconds: 3), () {
+        showUpdateBanner.value = false;
+      });
+    }
   }
 
   void deleteJob() {

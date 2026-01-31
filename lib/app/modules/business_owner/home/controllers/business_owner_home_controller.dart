@@ -71,10 +71,10 @@ class BusinessOwnerHomeController extends GetxController {
   }
 
   void onMyWorkers() {
-    Get.snackbar(
-      'My Workers',
-      'View all workers feature coming soon',
-      snackPosition: SnackPosition.BOTTOM,
-    );
+    Get.toNamed(Routes.BUSINESS_OWNER_MY_WORKERS);
+  }
+
+  void onRatingTap() {
+    Get.toNamed(Routes.BUSINESS_OWNER_REVIEWS);
   }
 }

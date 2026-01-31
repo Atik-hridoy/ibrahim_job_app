@@ -37,12 +37,42 @@ import '../modules/business_owner/my_jobs/bindings/my_jobs_binding.dart';
 import '../modules/business_owner/my_jobs/views/my_jobs_view.dart';
 import '../modules/business_owner/job_details/bindings/job_details_binding.dart';
 import '../modules/business_owner/job_details/views/job_details_view.dart';
+import '../modules/business_owner/assigned_workers/bindings/assigned_workers_binding.dart';
+import '../modules/business_owner/assigned_workers/views/assigned_workers_view.dart';
+import '../modules/business_owner/my_workers/bindings/my_workers_binding.dart';
+import '../modules/business_owner/my_workers/views/my_workers_view.dart';
+import '../modules/business_owner/worker_profile/bindings/worker_profile_binding.dart';
+import '../modules/business_owner/worker_profile/views/worker_profile_view.dart';
+import '../modules/business_owner/personal_info/bindings/personal_info_binding.dart';
+import '../modules/business_owner/personal_info/views/personal_info_view.dart';
+import '../modules/business_owner/security/bindings/security_binding.dart';
+import '../modules/business_owner/security/views/security_view.dart';
+import '../modules/business_owner/notification_settings/bindings/notification_settings_binding.dart';
+import '../modules/business_owner/notification_settings/views/notification_settings_view.dart';
+import '../modules/business_owner/payment_method/bindings/payment_method_binding.dart';
+import '../modules/business_owner/payment_method/views/payment_method_view.dart';
+import '../modules/business_owner/support_chat/bindings/support_chat_binding.dart';
+import '../modules/business_owner/support_chat/views/support_chat_view.dart';
+import '../modules/business_owner/faq/bindings/faq_binding.dart';
+import '../modules/business_owner/faq/views/faq_view.dart';
+import '../modules/business_owner/about_us/bindings/about_us_binding.dart';
+import '../modules/business_owner/about_us/views/about_us_view.dart';
+import '../modules/business_owner/privacy_policy/bindings/privacy_policy_binding.dart';
+import '../modules/business_owner/privacy_policy/views/privacy_policy_view.dart';
+import '../modules/business_owner/terms_conditions/bindings/terms_conditions_binding.dart';
+import '../modules/business_owner/terms_conditions/views/terms_conditions_view.dart';
+import '../modules/business_owner/contact_us/bindings/contact_us_binding.dart';
+import '../modules/business_owner/contact_us/views/contact_us_view.dart';
+import '../modules/business_owner/language/bindings/language_binding.dart';
+import '../modules/business_owner/language/views/language_view.dart';
+import '../modules/business_owner/reviews/bindings/reviews_binding.dart';
+import '../modules/business_owner/reviews/views/reviews_view.dart';
 part 'app_routes.dart';
 
 class AppPages {
   AppPages._();
 
-  static const INITIAL = Routes.BUSINESS_OWNER_MAIN;
+  static const INITIAL = Routes.SPLASH;
 
   static final routes = [
     GetPage(
@@ -136,6 +166,81 @@ class AppPages {
       name: _Paths.BUSINESS_OWNER_JOB_DETAILS,
       page: () => const JobDetailsView(),
       binding: JobDetailsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_ASSIGNED_WORKERS,
+      page: () => const AssignedWorkersView(),
+      binding: AssignedWorkersBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_MY_WORKERS,
+      page: () => const MyWorkersView(),
+      binding: MyWorkersBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_WORKER_PROFILE,
+      page: () => const WorkerProfileView(),
+      binding: WorkerProfileBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_PERSONAL_INFO,
+      page: () => const PersonalInfoView(),
+      binding: PersonalInfoBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_SECURITY,
+      page: () => const SecurityView(),
+      binding: SecurityBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_NOTIFICATION_SETTINGS,
+      page: () => const NotificationSettingsView(),
+      binding: NotificationSettingsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_PAYMENT_METHOD,
+      page: () => const PaymentMethodView(),
+      binding: PaymentMethodBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_SUPPORT_CHAT,
+      page: () => const SupportChatView(),
+      binding: SupportChatBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_FAQ,
+      page: () => const FaqView(),
+      binding: FaqBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_ABOUT_US,
+      page: () => const AboutUsView(),
+      binding: AboutUsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_PRIVACY_POLICY,
+      page: () => const PrivacyPolicyView(),
+      binding: PrivacyPolicyBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_TERMS_CONDITIONS,
+      page: () => const TermsConditionsView(),
+      binding: TermsConditionsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_CONTACT_US,
+      page: () => const ContactUsView(),
+      binding: ContactUsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_LANGUAGE,
+      page: () => const LanguageView(),
+      binding: LanguageBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_REVIEWS,
+      page: () => const ReviewsView(),
+      binding: ReviewsBinding(),
     ),
   ];
 }

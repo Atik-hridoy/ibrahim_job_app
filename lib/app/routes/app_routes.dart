@@ -25,6 +25,28 @@ abstract class Routes {
   static const BUSINESS_OWNER_WORK_DETAILS = _Paths.BUSINESS_OWNER_WORK_DETAILS;
   static const BUSINESS_OWNER_MY_JOBS_LIST = _Paths.BUSINESS_OWNER_MY_JOBS_LIST;
   static const BUSINESS_OWNER_JOB_DETAILS = _Paths.BUSINESS_OWNER_JOB_DETAILS;
+  static const BUSINESS_OWNER_ASSIGNED_WORKERS =
+      _Paths.BUSINESS_OWNER_ASSIGNED_WORKERS;
+  static const BUSINESS_OWNER_MY_WORKERS = _Paths.BUSINESS_OWNER_MY_WORKERS;
+  static const BUSINESS_OWNER_WORKER_PROFILE =
+      _Paths.BUSINESS_OWNER_WORKER_PROFILE;
+  static const BUSINESS_OWNER_PERSONAL_INFO =
+      _Paths.BUSINESS_OWNER_PERSONAL_INFO;
+  static const BUSINESS_OWNER_SECURITY = _Paths.BUSINESS_OWNER_SECURITY;
+  static const BUSINESS_OWNER_NOTIFICATION_SETTINGS =
+      _Paths.BUSINESS_OWNER_NOTIFICATION_SETTINGS;
+  static const BUSINESS_OWNER_PAYMENT_METHOD =
+      _Paths.BUSINESS_OWNER_PAYMENT_METHOD;
+  static const BUSINESS_OWNER_SUPPORT_CHAT = _Paths.BUSINESS_OWNER_SUPPORT_CHAT;
+  static const BUSINESS_OWNER_FAQ = _Paths.BUSINESS_OWNER_FAQ;
+  static const BUSINESS_OWNER_ABOUT_US = _Paths.BUSINESS_OWNER_ABOUT_US;
+  static const BUSINESS_OWNER_PRIVACY_POLICY =
+      _Paths.BUSINESS_OWNER_PRIVACY_POLICY;
+  static const BUSINESS_OWNER_TERMS_CONDITIONS =
+      _Paths.BUSINESS_OWNER_TERMS_CONDITIONS;
+  static const BUSINESS_OWNER_CONTACT_US = _Paths.BUSINESS_OWNER_CONTACT_US;
+  static const BUSINESS_OWNER_LANGUAGE = _Paths.BUSINESS_OWNER_LANGUAGE;
+  static const BUSINESS_OWNER_REVIEWS = _Paths.BUSINESS_OWNER_REVIEWS;
   static const PROFILE = _Paths.PROFILE;
   static const JOBS = _Paths.JOBS;
 }
@@ -54,6 +76,26 @@ abstract class _Paths {
   static const BUSINESS_OWNER_WORK_DETAILS = '/business-owner-work-details';
   static const BUSINESS_OWNER_MY_JOBS_LIST = '/business-owner-my-jobs-list';
   static const BUSINESS_OWNER_JOB_DETAILS = '/business-owner-job-details';
+  static const BUSINESS_OWNER_ASSIGNED_WORKERS =
+      '/business-owner-assigned-workers';
+  static const BUSINESS_OWNER_MY_WORKERS = '/business-owner-my-workers';
+  static const BUSINESS_OWNER_WORKER_PROFILE =
+      '/business-owner-worker-profile';
+  static const BUSINESS_OWNER_PERSONAL_INFO =
+      '/business-owner-personal-info';
+  static const BUSINESS_OWNER_SECURITY = '/business-owner-security';
+  static const BUSINESS_OWNER_NOTIFICATION_SETTINGS =
+      '/business-owner-notification-settings';
+  static const BUSINESS_OWNER_PAYMENT_METHOD = '/business-owner-payment-method';
+  static const BUSINESS_OWNER_SUPPORT_CHAT = '/business-owner-support-chat';
+  static const BUSINESS_OWNER_FAQ = '/business-owner-faq';
+  static const BUSINESS_OWNER_ABOUT_US = '/business-owner-about-us';
+  static const BUSINESS_OWNER_PRIVACY_POLICY = '/business-owner-privacy-policy';
+  static const BUSINESS_OWNER_TERMS_CONDITIONS =
+      '/business-owner-terms-conditions';
+  static const BUSINESS_OWNER_CONTACT_US = '/business-owner-contact-us';
+  static const BUSINESS_OWNER_LANGUAGE = '/business-owner-language';
+  static const BUSINESS_OWNER_REVIEWS = '/business-owner-reviews';
   static const PROFILE = '/profile';
   static const JOBS = '/jobs';
 }

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'custom_nav_icons.dart';
 
 class BusinessBottomNav extends StatelessWidget {
   final int currentIndex;
@@ -42,22 +43,22 @@ class BusinessBottomNav extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
             _buildNavItem(
-              icon: Icons.home_outlined,
+              iconWidget: (color) => HomeNavIcon(color: color, size: 22),
               label: 'Home',
               index: 0,
             ),
             _buildNavItem(
-              icon: Icons.work_outline,
-              label: 'My Jobs',
+              iconWidget: (color) => PaymentNavIcon(color: color, size: 22),
+              label: 'Payment',
               index: 1,
             ),
             _buildNavItem(
-              icon: Icons.chat_bubble_outline,
+              iconWidget: (color) => InboxNavIcon(color: color, size: 22),
               label: 'Inbox',
               index: 2,
             ),
             _buildNavItem(
-              icon: Icons.person_outline,
+              iconWidget: (color) => ProfileNavIcon(color: color, size: 22),
               label: 'Profile',
               index: 3,
             ),
@@ -68,11 +69,15 @@ class BusinessBottomNav extends StatelessWidget {
   }
 
   Widget _buildNavItem({
-    required IconData icon,
+    required Widget Function(Color) iconWidget,
     required String label,
     required int index,
   }) {
     final isSelected = currentIndex == index;
+    final color = isSelected
+        ? const Color(0xFF3164E6)
+        : const Color(0xFF99A1AE);
+    
     return GestureDetector(
       onTap: () => onTap(index),
       child: Container(
@@ -80,21 +85,13 @@ class BusinessBottomNav extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              icon,
-              color: isSelected
-                  ? const Color(0xFF3164E6)
-                  : const Color(0xFF99A1AE),
-              size: 22,
-            ),
+            iconWidget(color),
             const SizedBox(height: 2),
             Text(
               label,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: isSelected
-                    ? const Color(0xFF3164E6)
-                    : const Color(0xFF99A1AE),
+                color: color,
                 fontSize: 9,
                 fontFamily: 'Arial',
                 fontWeight: FontWeight.w700,

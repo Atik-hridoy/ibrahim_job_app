@@ -158,12 +158,17 @@ class PostJobController extends GetxController {
       return;
     }
 
-    Get.snackbar(
-      'Success',
-      isEditMode.value ? 'Job updated successfully!' : 'Job posted successfully!',
-      snackPosition: SnackPosition.BOTTOM,
-    );
-    Get.back();
+    if (isEditMode.value) {
+      // Navigate back to Job Details with updated flag
+      Get.back(result: {'updated': true});
+    } else {
+      Get.snackbar(
+        'Success',
+        'Job posted successfully!',
+        snackPosition: SnackPosition.BOTTOM,
+      );
+      Get.back();
+    }
   }
 
   void saveAsDraft() {
