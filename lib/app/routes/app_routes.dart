@@ -22,6 +22,9 @@ abstract class Routes {
   static const BUSINESS_OWNER_CHAT = _Paths.BUSINESS_OWNER_CHAT;
   static const BUSINESS_OWNER_POST_JOB = _Paths.BUSINESS_OWNER_POST_JOB;
   static const BUSINESS_OWNER_TODAYS_WORK = _Paths.BUSINESS_OWNER_TODAYS_WORK;
+  static const BUSINESS_OWNER_WORK_DETAILS = _Paths.BUSINESS_OWNER_WORK_DETAILS;
+  static const BUSINESS_OWNER_MY_JOBS_LIST = _Paths.BUSINESS_OWNER_MY_JOBS_LIST;
+  static const BUSINESS_OWNER_JOB_DETAILS = _Paths.BUSINESS_OWNER_JOB_DETAILS;
   static const PROFILE = _Paths.PROFILE;
   static const JOBS = _Paths.JOBS;
 }
@@ -48,6 +51,9 @@ abstract class _Paths {
   static const BUSINESS_OWNER_CHAT = '/business-owner-chat';
   static const BUSINESS_OWNER_POST_JOB = '/business-owner-post-job';
   static const BUSINESS_OWNER_TODAYS_WORK = '/business-owner-todays-work';
+  static const BUSINESS_OWNER_WORK_DETAILS = '/business-owner-work-details';
+  static const BUSINESS_OWNER_MY_JOBS_LIST = '/business-owner-my-jobs-list';
+  static const BUSINESS_OWNER_JOB_DETAILS = '/business-owner-job-details';
   static const PROFILE = '/profile';
   static const JOBS = '/jobs';
 }

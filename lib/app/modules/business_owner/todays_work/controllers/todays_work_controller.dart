@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import '../../../../routes/app_pages.dart';
 
 class TodaysWorkController extends GetxController {
   final workList = <Map<String, dynamic>>[
@@ -26,10 +27,31 @@ class TodaysWorkController extends GetxController {
   ].obs;
 
   void onWorkItemTap(Map<String, dynamic> work) {
-    Get.snackbar(
-      work['title'],
-      'Work details coming soon',
-      snackPosition: SnackPosition.BOTTOM,
+    Get.toNamed(
+      Routes.BUSINESS_OWNER_WORK_DETAILS,
+      arguments: {
+        'title': work['title'],
+        'category': work['title'],
+        'postedTime': 'Posted 3 hours ago',
+        'workersNeeded': work['workers'],
+        'date': 'Today',
+        'time': work['time'],
+        'payment': '\$120.00',
+        'paymentNote': 'Per worker',
+        'location': 'Downtown Event Center',
+        'address': '456 Downtown Ave, Central District',
+        'ratePerWorker': '\$120.00',
+        'workersHired': work['workers'],
+        'totalBudget': '\$360.00',
+        'description':
+            'Looking for professional waitstaff for a wedding reception. Must have experience with formal events and be able to work in a fast-paced environment.',
+        'requirements': [
+          'Professional appearance',
+          'Experience with formal events',
+          'Ability to work 6+ hours standing',
+          'Customer service skills',
+        ],
+      },
     );
   }
 }

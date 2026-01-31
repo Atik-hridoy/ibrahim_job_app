@@ -14,6 +14,7 @@ class PostJobController extends GetxController {
   final startTime = ''.obs;
   final endTime = ''.obs;
   final workersCount = 1.obs;
+  final isEditMode = false.obs;
 
   final categories = [
     'Event Waiter',
@@ -23,6 +24,50 @@ class PostJobController extends GetxController {
     'Cleaner',
     'Driver',
   ];
+
+  @override
+  void onInit() {
+    super.onInit();
+    // Check if we're in edit mode
+    if (Get.arguments != null && Get.arguments is Map) {
+      final args = Get.arguments as Map<String, dynamic>;
+      if (args['isEdit'] == true && args['jobData'] != null) {
+        isEditMode.value = true;
+        _loadJobData(args['jobData']);
+      }
+    }
+  }
+
+  void _loadJobData(Map<String, dynamic> jobData) {
+    jobTitleController.text = jobData['title'] ?? '';
+    
+    // Match category - if exact match not found, try to find partial match or set empty
+    String category = jobData['category'] ?? '';
+    if (categories.contains(category)) {
+      selectedCategory.value = category;
+    } else {
+      // Try to find a category that contains the job category
+      final matchedCategory = categories.firstWhere(
+        (cat) => cat.toLowerCase().contains(category.toLowerCase()),
+        orElse: () => '',
+      );
+      selectedCategory.value = matchedCategory;
+    }
+    
+    selectedDate.value = jobData['date'] ?? '';
+    startTime.value = jobData['time']?.split(' - ')[0] ?? '';
+    endTime.value = jobData['time']?.split(' - ')[1] ?? '';
+    workersCount.value = int.tryParse(jobData['workersCount'] ?? '1') ?? 1;
+    budgetController.text =
+        jobData['ratePerWorker']?.replaceAll('\$', '') ?? '';
+    venueController.text = jobData['location'] ?? '';
+    addressController.text = jobData['address'] ?? '';
+    descriptionController.text = jobData['description'] ?? '';
+    if (jobData['requirements'] != null && jobData['requirements'] is List) {
+      requirementsController.text =
+          (jobData['requirements'] as List).join('\n');
+    }
+  }
 
   @override
   void onClose() {
@@ -115,7 +160,7 @@ class PostJobController extends GetxController {
 
     Get.snackbar(
       'Success',
-      'Job posted successfully!',
+      isEditMode.value ? 'Job updated successfully!' : 'Job posted successfully!',
       snackPosition: SnackPosition.BOTTOM,
     );
     Get.back();

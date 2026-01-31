@@ -336,7 +336,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-For support, email: [your-email@example.com]
+For support, email: [atik.hridoy.00@gmail.com]
 
 ## 🔗 Links
 

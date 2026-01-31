@@ -31,6 +31,12 @@ import '../modules/business_owner/post_job/bindings/post_job_binding.dart';
 import '../modules/business_owner/post_job/views/post_job_view.dart';
 import '../modules/business_owner/todays_work/bindings/todays_work_binding.dart';
 import '../modules/business_owner/todays_work/views/todays_work_view.dart';
+import '../modules/business_owner/work_details/bindings/work_details_binding.dart';
+import '../modules/business_owner/work_details/views/work_details_view.dart';
+import '../modules/business_owner/my_jobs/bindings/my_jobs_binding.dart';
+import '../modules/business_owner/my_jobs/views/my_jobs_view.dart';
+import '../modules/business_owner/job_details/bindings/job_details_binding.dart';
+import '../modules/business_owner/job_details/views/job_details_view.dart';
 part 'app_routes.dart';
 
 class AppPages {
@@ -115,6 +121,21 @@ class AppPages {
       name: _Paths.BUSINESS_OWNER_TODAYS_WORK,
       page: () => const TodaysWorkView(),
       binding: TodaysWorkBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_WORK_DETAILS,
+      page: () => const WorkDetailsView(),
+      binding: WorkDetailsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_MY_JOBS_LIST,
+      page: () => const MyJobsView(),
+      binding: MyJobsBinding(),
+    ),
+    GetPage(
+      name: _Paths.BUSINESS_OWNER_JOB_DETAILS,
+      page: () => const JobDetailsView(),
+      binding: JobDetailsBinding(),
     ),
   ];
 }

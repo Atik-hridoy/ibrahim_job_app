@@ -67,11 +67,7 @@ class BusinessOwnerHomeController extends GetxController {
   }
 
   void onMyJobPosts() {
-    Get.snackbar(
-      'My Job Posts',
-      'Manage postings feature coming soon',
-      snackPosition: SnackPosition.BOTTOM,
-    );
+    Get.toNamed(Routes.BUSINESS_OWNER_MY_JOBS_LIST);
   }
 
   void onMyWorkers() {
