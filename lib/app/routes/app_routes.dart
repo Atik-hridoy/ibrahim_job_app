@@ -14,6 +14,14 @@ abstract class Routes {
   static const PENDING_APPROVAL = _Paths.PENDING_APPROVAL;
   static const HOME = _Paths.HOME;
   static const JOB_SEEKER_HOME = _Paths.JOB_SEEKER_HOME;
+  static const JOB_SEEKER_WALLET = _Paths.JOB_SEEKER_WALLET;
+  static const JOB_SEEKER_WITHDRAW = _Paths.JOB_SEEKER_WITHDRAW;
+  static const JOB_SEEKER_BROWSE_JOBS = _Paths.JOB_SEEKER_BROWSE_JOBS;
+  static const JOB_SEEKER_MY_JOBS = _Paths.JOB_SEEKER_MY_JOBS;
+  static const JOB_SEEKER_INBOX = _Paths.JOB_SEEKER_INBOX;
+  static const JOB_SEEKER_PROFILE = _Paths.JOB_SEEKER_PROFILE;
+  static const JOB_SEEKER_JOB_DETAILS = _Paths.JOB_SEEKER_JOB_DETAILS;
+  static const JOB_SEEKER_FILTER = _Paths.JOB_SEEKER_FILTER;
   static const BUSINESS_OWNER_MAIN = _Paths.BUSINESS_OWNER_MAIN;
   static const BUSINESS_OWNER_HOME = _Paths.BUSINESS_OWNER_HOME;
   static const BUSINESS_OWNER_MY_JOBS = _Paths.BUSINESS_OWNER_MY_JOBS;
@@ -65,6 +73,14 @@ abstract class _Paths {
   static const PENDING_APPROVAL = '/pending-approval';
   static const HOME = '/home';
   static const JOB_SEEKER_HOME = '/job-seeker-home';
+  static const JOB_SEEKER_WALLET = '/job-seeker-wallet';
+  static const JOB_SEEKER_WITHDRAW = '/job-seeker-withdraw';
+  static const JOB_SEEKER_BROWSE_JOBS = '/job-seeker-browse-jobs';
+  static const JOB_SEEKER_MY_JOBS = '/job-seeker-my-jobs';
+  static const JOB_SEEKER_INBOX = '/job-seeker-inbox';
+  static const JOB_SEEKER_PROFILE = '/job-seeker-profile';
+  static const JOB_SEEKER_JOB_DETAILS = '/job-seeker-job-details';
+  static const JOB_SEEKER_FILTER = '/job-seeker-filter';
   static const BUSINESS_OWNER_MAIN = '/business-owner-main';
   static const BUSINESS_OWNER_HOME = '/business-owner-home';
   static const BUSINESS_OWNER_MY_JOBS = '/business-owner-my-jobs';
@@ -79,10 +95,8 @@ abstract class _Paths {
   static const BUSINESS_OWNER_ASSIGNED_WORKERS =
       '/business-owner-assigned-workers';
   static const BUSINESS_OWNER_MY_WORKERS = '/business-owner-my-workers';
-  static const BUSINESS_OWNER_WORKER_PROFILE =
-      '/business-owner-worker-profile';
-  static const BUSINESS_OWNER_PERSONAL_INFO =
-      '/business-owner-personal-info';
+  static const BUSINESS_OWNER_WORKER_PROFILE = '/business-owner-worker-profile';
+  static const BUSINESS_OWNER_PERSONAL_INFO = '/business-owner-personal-info';
   static const BUSINESS_OWNER_SECURITY = '/business-owner-security';
   static const BUSINESS_OWNER_NOTIFICATION_SETTINGS =
       '/business-owner-notification-settings';

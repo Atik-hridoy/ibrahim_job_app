@@ -1,4 +1,8 @@
 import 'package:get/get.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/job_details/bindings/job_seeker_job_details_binding.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/job_details/views/job_seeker_job_details_view.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/filter/bindings/job_seeker_filter_binding.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/filter/views/job_seeker_filter_view.dart';
 import '../modules/splash/bindings/splash_binding.dart';
 import '../modules/splash/views/splash_view.dart';
 import '../modules/onboarding/bindings/onboarding_binding.dart';
@@ -21,8 +25,18 @@ import '../modules/pending_approval/bindings/pending_approval_binding.dart';
 import '../modules/pending_approval/views/pending_approval_view.dart';
 import '../modules/profile/bindings/profile_binding.dart';
 import '../modules/profile/views/profile_view.dart';
-// import '../modules/job_seeker/home/bindings/job_seeker_home_binding.dart';
-// import '../modules/job_seeker/home/views/job_seeker_home_view.dart';
+import '../modules/job_seeker/home/bindings/job_seeker_home_binding.dart';
+import '../modules/job_seeker/home/views/job_seeker_home_view.dart';
+import '../modules/job_seeker/wallet/bindings/job_seeker_wallet_binding.dart';
+import '../modules/job_seeker/wallet/views/job_seeker_wallet_view.dart';
+import '../modules/job_seeker/browse_jobs/bindings/job_seeker_browse_jobs_binding.dart';
+import '../modules/job_seeker/browse_jobs/views/job_seeker_browse_jobs_view.dart';
+import '../modules/job_seeker/my_jobs/bindings/job_seeker_my_jobs_binding.dart';
+import '../modules/job_seeker/my_jobs/views/job_seeker_my_jobs_view.dart';
+import '../modules/job_seeker/inbox/bindings/job_seeker_inbox_binding.dart';
+import '../modules/job_seeker/inbox/views/job_seeker_inbox_view.dart';
+import '../modules/job_seeker/profile/bindings/job_seeker_profile_binding.dart';
+import '../modules/job_seeker/profile/views/job_seeker_profile_view.dart';
 import '../modules/business_owner/main/bindings/business_owner_main_binding.dart';
 import '../modules/business_owner/main/views/business_owner_main_view.dart';
 import '../modules/business_owner/chat/bindings/chat_binding.dart';
@@ -72,7 +86,7 @@ part 'app_routes.dart';
 class AppPages {
   AppPages._();
 
-  static const INITIAL = Routes.SPLASH;
+  static const INITIAL = Routes.JOB_SEEKER_HOME;
 
   static final routes = [
     GetPage(
@@ -130,6 +144,52 @@ class AppPages {
       name: _Paths.PROFILE,
       page: () => const ProfileView(),
       binding: ProfileBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_HOME,
+      page: () => const JobSeekerHomeView(),
+      binding: JobSeekerHomeBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_WALLET,
+      page: () => const JobSeekerWalletView(),
+      binding: JobSeekerWalletBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_BROWSE_JOBS,
+      page: () => const JobSeekerBrowseJobsView(),
+      binding: JobSeekerBrowseJobsBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_MY_JOBS,
+      page: () => const JobSeekerMyJobsView(),
+      binding: JobSeekerMyJobsBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_INBOX,
+      page: () => const JobSeekerInboxView(),
+      binding: JobSeekerInboxBinding(),
+    ),
+
+    GetPage(
+      name: _Paths.JOB_SEEKER_PROFILE,
+      page: () => const JobSeekerProfileView(),
+      binding: JobSeekerProfileBinding(),
+    ),
+    GetPage(
+      name: _Paths.JOB_SEEKER_JOB_DETAILS,
+      page: () => const JobSeekerJobDetailsView(),
+      binding: JobSeekerJobDetailsBinding(),
+    ),
+    GetPage(
+      name: _Paths.JOB_SEEKER_FILTER,
+      page: () => const JobSeekerFilterView(),
+      binding: JobSeekerFilterBinding(),
     ),
 
     GetPage(

@@ -40,6 +40,20 @@ class AuthView extends GetView<AuthController> {
                   PhoneInput(),
                   const SizedBox(height: 17),
                   ContinueButton(),
+                  const SizedBox(height: 12),
+                  TextButton(
+                    onPressed: () {
+                      Get.toNamed('/job-seeker-home');
+                    },
+                    child: Text(
+                      'Job Seeker',
+                      style: TextStyle(
+                        color: Color(0xFF3164E6),
+                        fontSize: 16,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
                 ],
               ),
             ),
