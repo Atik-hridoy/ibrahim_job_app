@@ -52,7 +52,10 @@ class JobSeekerBrowseJobsView extends GetView<JobSeekerBrowseJobsController> {
               onHomeTap: () => Get.offNamed(Routes.JOB_SEEKER_HOME),
               onBrowseJobsTap: () {},
               onMyJobsTap: () => Get.offNamed(Routes.JOB_SEEKER_MY_JOBS),
-              onInboxTap: () => Get.offNamed(Routes.JOB_SEEKER_INBOX),
+              onInboxTap: () => Get.toNamed(
+                Routes.SHARED_INBOX,
+                arguments: {'userRole': 'job_seeker'},
+              ),
               onProfileTap: () => Get.offNamed(Routes.JOB_SEEKER_PROFILE),
             ),
           ),

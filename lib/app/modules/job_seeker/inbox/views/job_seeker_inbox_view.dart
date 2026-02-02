@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../../routes/app_pages.dart';
-import '../../home/widgets/bottom_navigation.dart';
 import '../controllers/job_seeker_inbox_controller.dart';
 
 class JobSeekerInboxView extends GetView<JobSeekerInboxController> {
@@ -10,35 +9,18 @@ class JobSeekerInboxView extends GetView<JobSeekerInboxController> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: const Color(0xFFF9FAFB),
-      body: Stack(
-        children: [
-          const Center(
-            child: Text(
-              'Inbox',
-              style: TextStyle(
-                color: Color(0xFF101727),
-                fontSize: 18,
-                fontFamily: 'Arial',
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-          Positioned(
-            left: 0,
-            right: 0,
-            bottom: 0,
-            child: BottomNavigation(
-              currentIndex: 3,
-              onHomeTap: () => Get.offNamed(Routes.JOB_SEEKER_HOME),
-              onBrowseJobsTap: () => Get.offNamed(Routes.JOB_SEEKER_BROWSE_JOBS),
-              onMyJobsTap: () => Get.offNamed(Routes.JOB_SEEKER_MY_JOBS),
-              onInboxTap: () {},
-              onProfileTap: () => Get.offNamed(Routes.JOB_SEEKER_PROFILE),
-            ),
-          ),
-        ],
+    // Navigate to shared inbox immediately
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      Get.offNamed(
+        Routes.SHARED_INBOX,
+        arguments: {'userRole': 'job_seeker'},
+      );
+    });
+
+    return const Scaffold(
+      backgroundColor: Color(0xFFF9FAFB),
+      body: Center(
+        child: CircularProgressIndicator(),
       ),
     );
   }

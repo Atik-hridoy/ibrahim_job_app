@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 class LanguageController extends GetxController {
@@ -14,17 +15,35 @@ class LanguageController extends GetxController {
       'code': 'ar',
       'name': 'Arabic',
       'nativeName': 'العربية',
-      'flag': '🇸🇦',
+      'flag': '🇦🇪',
+    },
+    {
+      'code': 'ru',
+      'name': 'Russian',
+      'nativeName': 'Русский',
+      'flag': '🇷🇺',
+    },
+    {
+      'code': 'he',
+      'name': 'Hebrew',
+      'nativeName': 'עברית',
+      'flag': '🇮🇱',
     },
   ];
 
   void selectLanguage(String languageName) {
     selectedLanguage.value = languageName;
+  }
+
+  void savePreference() {
     Get.snackbar(
-      'Language Changed',
-      'Language changed to $languageName',
+      'Success',
+      'Language preference saved: ${selectedLanguage.value}',
       snackPosition: SnackPosition.BOTTOM,
+      backgroundColor: const Color(0xFF10B981),
+      colorText: Colors.white,
     );
+    Get.back();
   }
 
   void onBack() {

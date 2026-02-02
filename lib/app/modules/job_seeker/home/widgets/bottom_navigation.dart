@@ -31,11 +31,11 @@ class BottomNavigation extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          _buildNavItem('Home', Icons.home_outlined, 0, onHomeTap),
-          _buildNavItem('Browse Jobs', Icons.search, 1, onBrowseJobsTap),
-          _buildNavItem('My Jobs', Icons.work_outline, 2, onMyJobsTap),
-          _buildNavItem('Inbox', Icons.chat_bubble_outline, 3, onInboxTap),
-          _buildNavItem('Profile', Icons.person_outline, 4, onProfileTap),
+          _buildNavItem('Home', Icons.home_rounded, 0, onHomeTap),
+          _buildNavItem('Browse Jobs', Icons.search_rounded, 1, onBrowseJobsTap),
+          _buildNavItem('My Jobs', Icons.work_history_rounded, 2, onMyJobsTap),
+          _buildNavItem('Inbox', Icons.mail_outline_rounded, 3, onInboxTap),
+          _buildNavItem('Profile', Icons.account_circle_outlined, 4, onProfileTap),
         ],
       ),
     );
@@ -54,9 +54,9 @@ class BottomNavigation extends StatelessWidget {
             Icon(
               icon,
               color: isActive ? const Color(0xFF3164E6) : const Color(0xFF697282),
-              size: 22,
+              size: 24,
             ),
-            const SizedBox(height: 2),
+            const SizedBox(height: 4),
             Text(
               title,
               textAlign: TextAlign.center,
@@ -64,7 +64,7 @@ class BottomNavigation extends StatelessWidget {
                 color: isActive ? const Color(0xFF3164E6) : const Color(0xFF697282),
                 fontSize: 10,
                 fontFamily: 'Inter',
-                fontWeight: FontWeight.w400,
+                fontWeight: FontWeight.w500,
                 height: 1.33,
               ),
             ),

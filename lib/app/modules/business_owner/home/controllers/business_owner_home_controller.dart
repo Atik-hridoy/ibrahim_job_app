@@ -51,11 +51,7 @@ class BusinessOwnerHomeController extends GetxController {
   ].obs;
 
   void onNotificationTap() {
-    Get.snackbar(
-      'Notifications',
-      'You have ${notificationCount.value} new notifications',
-      snackPosition: SnackPosition.TOP,
-    );
+    Get.toNamed(Routes.JOB_SEEKER_NOTIFICATIONS);
   }
 
   void onPostNewJob() {

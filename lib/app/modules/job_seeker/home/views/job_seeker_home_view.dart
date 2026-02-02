@@ -45,11 +45,10 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                           children: [
                             WelcomeHeader(
                               onNotificationTap: () {
-                                print('Notification tapped');
+                                Get.toNamed(Routes.JOB_SEEKER_NOTIFICATIONS);
                               },
-                              onProfileTap: () {
-                                print('Profile tapped');
-                              },
+                              onProfileTap: () =>
+                                  Get.offNamed(Routes.JOB_SEEKER_PROFILE),
                             ),
                             const SizedBox(height: 20),
                             BalanceCard(
@@ -181,17 +180,15 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                 Get.offNamed(Routes.JOB_SEEKER_BROWSE_JOBS);
               },
               onMyJobsTap: () {
-                // Handle my jobs tap
-                print('My jobs tapped');
+                Get.offNamed(Routes.JOB_SEEKER_MY_JOBS);
               },
               onInboxTap: () {
-                // Handle inbox tap
-                print('Inbox tapped');
+                Get.offNamed(
+                  Routes.SHARED_INBOX,
+                  arguments: {'userRole': 'job_seeker'},
+                );
               },
-              onProfileTap: () {
-                // Handle profile tap
-                print('Profile tapped');
-              },
+              onProfileTap: () => Get.offNamed(Routes.JOB_SEEKER_PROFILE),
             ),
           ),
         ],

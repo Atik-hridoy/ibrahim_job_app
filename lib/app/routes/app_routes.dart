@@ -20,8 +20,18 @@ abstract class Routes {
   static const JOB_SEEKER_MY_JOBS = _Paths.JOB_SEEKER_MY_JOBS;
   static const JOB_SEEKER_INBOX = _Paths.JOB_SEEKER_INBOX;
   static const JOB_SEEKER_PROFILE = _Paths.JOB_SEEKER_PROFILE;
+  static const JOB_SEEKER_PERSONAL_INFO = _Paths.JOB_SEEKER_PERSONAL_INFO;
+  static const JOB_SEEKER_JOB_PREFERENCES = _Paths.JOB_SEEKER_JOB_PREFERENCES;
+  static const JOB_SEEKER_NOTIFICATION_SETTINGS =
+      _Paths.JOB_SEEKER_NOTIFICATION_SETTINGS;
   static const JOB_SEEKER_JOB_DETAILS = _Paths.JOB_SEEKER_JOB_DETAILS;
+  static const JOB_SEEKER_MY_JOB_DETAILS = _Paths.JOB_SEEKER_MY_JOB_DETAILS;
+  static const JOB_SEEKER_ATTENDANCE = _Paths.JOB_SEEKER_ATTENDANCE;
+  static const JOB_SEEKER_JOB_COMPLETION = _Paths.JOB_SEEKER_JOB_COMPLETION;
   static const JOB_SEEKER_FILTER = _Paths.JOB_SEEKER_FILTER;
+  static const JOB_SEEKER_NOTIFICATIONS = _Paths.JOB_SEEKER_NOTIFICATIONS;
+  static const SHARED_INBOX = _Paths.SHARED_INBOX;
+  static const SHARED_CHAT = _Paths.SHARED_CHAT;
   static const BUSINESS_OWNER_MAIN = _Paths.BUSINESS_OWNER_MAIN;
   static const BUSINESS_OWNER_HOME = _Paths.BUSINESS_OWNER_HOME;
   static const BUSINESS_OWNER_MY_JOBS = _Paths.BUSINESS_OWNER_MY_JOBS;
@@ -79,8 +89,18 @@ abstract class _Paths {
   static const JOB_SEEKER_MY_JOBS = '/job-seeker-my-jobs';
   static const JOB_SEEKER_INBOX = '/job-seeker-inbox';
   static const JOB_SEEKER_PROFILE = '/job-seeker-profile';
+  static const JOB_SEEKER_PERSONAL_INFO = '/job-seeker-personal-info';
+  static const JOB_SEEKER_JOB_PREFERENCES = '/job-seeker-job-preferences';
+  static const JOB_SEEKER_NOTIFICATION_SETTINGS =
+      '/job-seeker-notification-settings';
   static const JOB_SEEKER_JOB_DETAILS = '/job-seeker-job-details';
+  static const JOB_SEEKER_MY_JOB_DETAILS = '/job-seeker-my-job-details';
+  static const JOB_SEEKER_ATTENDANCE = '/job-seeker-attendance';
+  static const JOB_SEEKER_JOB_COMPLETION = '/job-seeker-job-completion';
   static const JOB_SEEKER_FILTER = '/job-seeker-filter';
+  static const JOB_SEEKER_NOTIFICATIONS = '/job-seeker-notifications';
+  static const SHARED_INBOX = '/shared-inbox';
+  static const SHARED_CHAT = '/shared-chat';
   static const BUSINESS_OWNER_MAIN = '/business-owner-main';
   static const BUSINESS_OWNER_HOME = '/business-owner-home';
   static const BUSINESS_OWNER_MY_JOBS = '/business-owner-my-jobs';
