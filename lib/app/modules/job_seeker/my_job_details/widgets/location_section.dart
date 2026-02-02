@@ -97,8 +97,82 @@ class LocationSection extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
+          // Get Directions button (always show)
+          InkWell(
+            onTap: onGetDirections,
+            borderRadius: BorderRadius.circular(12),
+            child: Container(
+              width: double.infinity,
+              height: 48,
+              decoration: BoxDecoration(
+                color: const Color(0xFFEFF6FF),
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  const Icon(
+                    Icons.navigation,
+                    color: Color(0xFF3164E6),
+                    size: 16,
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    'Get Directions ($distance)',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      color: Color(0xFF3164E6),
+                      fontSize: 14,
+                      fontFamily: 'Arial',
+                      fontWeight: FontWeight.w700,
+                      height: 1.43,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          // Check In button for ready to start jobs
+          if (isReadyToStart && onCheckIn != null) ...[
+            const SizedBox(height: 12),
+            InkWell(
+              onTap: onCheckIn,
+              borderRadius: BorderRadius.circular(12),
+              child: Container(
+                width: double.infinity,
+                height: 48,
+                decoration: BoxDecoration(
+                  color: const Color(0xFF3164E6),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: const [
+                    Icon(
+                      Icons.play_arrow,
+                      color: Colors.white,
+                      size: 20,
+                    ),
+                    SizedBox(width: 8),
+                    Text(
+                      'Check In Now',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 16,
+                        fontFamily: 'Arial',
+                        fontWeight: FontWeight.w700,
+                        height: 1.50,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
           // Check Out button for active jobs
           if (isActive && onCheckOut != null) ...[
+            const SizedBox(height: 12),
             InkWell(
               onTap: onCheckOut,
               borderRadius: BorderRadius.circular(12),
@@ -135,80 +209,6 @@ class LocationSection extends StatelessWidget {
                         fontFamily: 'Arial',
                         fontWeight: FontWeight.w700,
                         height: 1.50,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ]
-          // Check In button for ready to start jobs
-          else if (isReadyToStart && onCheckIn != null) ...[
-            InkWell(
-              onTap: onCheckIn,
-              borderRadius: BorderRadius.circular(12),
-              child: Container(
-                width: double.infinity,
-                height: 48,
-                decoration: BoxDecoration(
-                  color: const Color(0xFF3164E6),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: const [
-                    Icon(
-                      Icons.play_arrow,
-                      color: Colors.white,
-                      size: 20,
-                    ),
-                    SizedBox(width: 8),
-                    Text(
-                      'Check In Now',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 16,
-                        fontFamily: 'Arial',
-                        fontWeight: FontWeight.w700,
-                        height: 1.50,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ]
-          // Get Directions button for all jobs
-          else ...[
-            InkWell(
-              onTap: onGetDirections,
-              borderRadius: BorderRadius.circular(12),
-              child: Container(
-                width: double.infinity,
-                height: 48,
-                decoration: BoxDecoration(
-                  color: const Color(0xFFEFF6FF),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    const Icon(
-                      Icons.navigation,
-                      color: Color(0xFF3164E6),
-                      size: 16,
-                    ),
-                    const SizedBox(width: 8),
-                    Text(
-                      'Get Directions ($distance)',
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        color: Color(0xFF3164E6),
-                        fontSize: 14,
-                        fontFamily: 'Arial',
-                        fontWeight: FontWeight.w700,
-                        height: 1.43,
                       ),
                     ),
                   ],

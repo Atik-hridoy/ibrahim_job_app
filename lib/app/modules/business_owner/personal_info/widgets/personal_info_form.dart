@@ -3,7 +3,7 @@ import 'package:get/get.dart';
 import '../controllers/personal_info_controller.dart';
 import 'info_field.dart';
 
-class PersonalInfoForm extends GetView<PersonalInfoController> {
+class PersonalInfoForm extends GetView<BusinessOwnerPersonalInfoController> {
   const PersonalInfoForm({super.key});
 
   @override

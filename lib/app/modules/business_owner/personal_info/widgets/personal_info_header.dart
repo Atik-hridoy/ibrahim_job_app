@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/personal_info/controllers/personal_info_controller.dart';
 import '../controllers/personal_info_controller.dart';
 
-class PersonalInfoHeader extends GetView<PersonalInfoController> {
+class PersonalInfoHeader extends GetView<BusinessOwnerPersonalInfoController> {
   const PersonalInfoHeader({super.key});
 
   @override

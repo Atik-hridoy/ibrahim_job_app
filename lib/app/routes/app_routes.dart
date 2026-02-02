@@ -28,6 +28,7 @@ abstract class Routes {
   static const JOB_SEEKER_MY_JOB_DETAILS = _Paths.JOB_SEEKER_MY_JOB_DETAILS;
   static const JOB_SEEKER_ATTENDANCE = _Paths.JOB_SEEKER_ATTENDANCE;
   static const JOB_SEEKER_JOB_COMPLETION = _Paths.JOB_SEEKER_JOB_COMPLETION;
+  static const JOB_SEEKER_MAP_VIEW = _Paths.JOB_SEEKER_MAP_VIEW;
   static const JOB_SEEKER_FILTER = _Paths.JOB_SEEKER_FILTER;
   static const JOB_SEEKER_NOTIFICATIONS = _Paths.JOB_SEEKER_NOTIFICATIONS;
   static const SHARED_INBOX = _Paths.SHARED_INBOX;
@@ -97,6 +98,7 @@ abstract class _Paths {
   static const JOB_SEEKER_MY_JOB_DETAILS = '/job-seeker-my-job-details';
   static const JOB_SEEKER_ATTENDANCE = '/job-seeker-attendance';
   static const JOB_SEEKER_JOB_COMPLETION = '/job-seeker-job-completion';
+  static const JOB_SEEKER_MAP_VIEW = '/job-seeker-map-view';
   static const JOB_SEEKER_FILTER = '/job-seeker-filter';
   static const JOB_SEEKER_NOTIFICATIONS = '/job-seeker-notifications';
   static const SHARED_INBOX = '/shared-inbox';

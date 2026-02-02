@@ -6,7 +6,7 @@ import '../widgets/profile_photo_section.dart';
 import '../widgets/personal_info_form.dart';
 import '../widgets/save_button.dart';
 
-class PersonalInfoView extends GetView<PersonalInfoController> {
+class PersonalInfoView extends GetView<BusinessOwnerPersonalInfoController> {
   const PersonalInfoView({super.key});
 
   @override

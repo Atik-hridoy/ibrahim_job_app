@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-class PersonalInfoController extends GetxController {
+class BusinessOwnerPersonalInfoController extends GetxController {
   final fullNameController = TextEditingController(text: 'Sarah Johnson');
   final emailController = TextEditingController(text: 'sarah.j@email.com');
   final phoneController = TextEditingController(text: '+1 (555) 123-4567');

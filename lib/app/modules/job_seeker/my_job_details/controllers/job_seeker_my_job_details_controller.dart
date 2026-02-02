@@ -48,7 +48,14 @@ class JobSeekerMyJobDetailsController extends GetxController {
   }
 
   void onGetDirections() {
-    Get.snackbar('Directions', 'Opening map...');
+    Get.toNamed(
+      Routes.JOB_SEEKER_MAP_VIEW,
+      arguments: {
+        'jobTitle': jobTitle,
+        'location': location,
+        'address': address,
+      },
+    );
   }
 
   void onCheckIn() {

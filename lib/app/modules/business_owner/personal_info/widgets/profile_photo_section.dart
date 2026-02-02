@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controllers/personal_info_controller.dart';
 
-class ProfilePhotoSection extends GetView<PersonalInfoController> {
+class ProfilePhotoSection extends GetView<BusinessOwnerPersonalInfoController> {
   const ProfilePhotoSection({super.key});
 
   @override

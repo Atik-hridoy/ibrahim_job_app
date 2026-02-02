@@ -7,6 +7,8 @@ import 'package:job_app_by_ibrahim/app/modules/job_seeker/attendance/bindings/at
 import 'package:job_app_by_ibrahim/app/modules/job_seeker/attendance/views/attendance_view.dart';
 import 'package:job_app_by_ibrahim/app/modules/job_seeker/job_completion/bindings/job_completion_binding.dart';
 import 'package:job_app_by_ibrahim/app/modules/job_seeker/job_completion/views/job_completion_view.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/map_view/bindings/map_view_binding.dart';
+import 'package:job_app_by_ibrahim/app/modules/job_seeker/map_view/views/map_view.dart';
 import 'package:job_app_by_ibrahim/app/modules/job_seeker/filter/bindings/job_seeker_filter_binding.dart';
 import 'package:job_app_by_ibrahim/app/modules/job_seeker/filter/views/job_seeker_filter_view.dart';
 import '../modules/job_seeker/notifications/bindings/notifications_binding.dart';
@@ -75,6 +77,7 @@ import '../modules/business_owner/my_workers/bindings/my_workers_binding.dart';
 import '../modules/business_owner/my_workers/views/my_workers_view.dart';
 import '../modules/business_owner/worker_profile/bindings/worker_profile_binding.dart';
 import '../modules/business_owner/worker_profile/views/worker_profile_view.dart';
+import '../modules/business_owner/personal_info/bindings/personal_info_binding.dart';
 import '../modules/business_owner/personal_info/views/personal_info_view.dart';
 import '../modules/business_owner/security/bindings/security_binding.dart';
 import '../modules/business_owner/security/views/security_view.dart';
@@ -101,7 +104,7 @@ part 'app_routes.dart';
 class AppPages {
   AppPages._();
 
-  static const INITIAL = Routes.JOB_SEEKER_HOME;
+  static const INITIAL = Routes.SPLASH;
 
   static final routes = [
     GetPage(
@@ -237,6 +240,11 @@ class AppPages {
       binding: JobCompletionBinding(),
     ),
     GetPage(
+      name: _Paths.JOB_SEEKER_MAP_VIEW,
+      page: () => const MapView(),
+      binding: MapViewBinding(),
+    ),
+    GetPage(
       name: _Paths.JOB_SEEKER_FILTER,
       page: () => const JobSeekerFilterView(),
       binding: JobSeekerFilterBinding(),
@@ -311,7 +319,7 @@ class AppPages {
     GetPage(
       name: _Paths.BUSINESS_OWNER_PERSONAL_INFO,
       page: () => const PersonalInfoView(),
-      binding: PersonalInfoBinding(),
+      binding: BusinessOwnerPersonalInfoBinding(),
     ),
     GetPage(
       name: _Paths.BUSINESS_OWNER_SECURITY,
