@@ -41,6 +41,16 @@ const Map<String, String> arSA = {
   'skip': 'تخطي',
   'next': 'التالي',
   'get_started': 'ابدأ',
+  'or': 'أو',
+  'continue_with_google': 'متابعة مع Google',
+  'already_have_account': 'هل لديك حساب بالفعل؟ ',
+  'sign_in_here': 'سجل الدخول هنا',
+  'join_workconnect_and_start_earning': 'انضم إلى WorkConnect وابدأ في الكسب',
+  'how_do_you_want_to_use_xtra': 'كيف تريد استخدام XTRA؟',
+  'find_nearby_jobs_and_get_paid_securely': 'ابحث عن وظائف قريبة واحصل على أموالك بأمان.',
+  'post_jobs_hire_workers': 'انشر الوظائف، وظف العمال',
+  'enter_6_digit_code_sent_to_phone': 'أدخل الرمز المكون من 6 أرقام المرسل إلى هاتفك.',
+  'resend_otp_in': 'إعادة إرسال OTP في ',
 
   // User Roles
   'job_seeker': 'باحث عن عمل',

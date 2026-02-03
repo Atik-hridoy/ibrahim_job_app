@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import '../controllers/otp_controller.dart';
 import '../widgets/otp_input_field.dart';
 import '../../../core/utils/assets.dart';
+import '../../../localization/translation_keys.dart';
 
 class OtpView extends GetView<OtpController> {
   const OtpView({super.key});
@@ -87,7 +88,7 @@ class OtpView extends GetView<OtpController> {
                   SizedBox(
                     width: double.infinity,
                     child: Text(
-                      'Verify OTP',
+                      TranslationKeys.verifyOtp.tr,
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Color(0xFF3164E6),
@@ -102,7 +103,7 @@ class OtpView extends GetView<OtpController> {
                   SizedBox(
                     width: 339,
                     child: Text(
-                      'Enter the 6-digit code sent to your phone.',
+                      'enter_6_digit_code_sent_to_phone'.tr,
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Color(0xFF697282),
@@ -141,7 +142,7 @@ class OtpView extends GetView<OtpController> {
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Text(
-                            'Resend OTP in ',
+                            'resend_otp_in'.tr,
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               color: Color(0xFF4A5565),

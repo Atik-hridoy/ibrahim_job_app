@@ -6,6 +6,7 @@ import '../widgets/auth_header.dart';
 import '../widgets/phone_input.dart';
 import '../widgets/continue_button.dart';
 import '../widgets/signup_link.dart';
+import '../../../localization/translation_keys.dart';
 
 class AuthView extends GetView<AuthController> {
   const AuthView({super.key});
@@ -46,7 +47,7 @@ class AuthView extends GetView<AuthController> {
                       Get.toNamed('/job-seeker-home');
                     },
                     child: Text(
-                      'Job Seeker',
+                      TranslationKeys.jobSeeker.tr,
                       style: TextStyle(
                         color: Color(0xFF3164E6),
                         fontSize: 16,

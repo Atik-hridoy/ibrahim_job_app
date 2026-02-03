@@ -41,6 +41,16 @@ const Map<String, String> enUS = {
   'skip': 'Skip',
   'next': 'Next',
   'get_started': 'Get Started',
+  'or': 'OR',
+  'continue_with_google': 'Continue with Google',
+  'already_have_account': 'Already have an account? ',
+  'sign_in_here': 'Sign in here',
+  'join_workconnect_and_start_earning': 'Join WorkConnect and start earning',
+  'how_do_you_want_to_use_xtra': 'How do you want to use XTRA?',
+  'find_nearby_jobs_and_get_paid_securely': 'Find nearby jobs and get paid securely.',
+  'post_jobs_hire_workers': 'Post jobs, hire workers',
+  'enter_6_digit_code_sent_to_phone': 'Enter the 6-digit code sent to your phone.',
+  'resend_otp_in': 'Resend OTP in ',
 
   // User Roles
   'job_seeker': 'Job Seeker',

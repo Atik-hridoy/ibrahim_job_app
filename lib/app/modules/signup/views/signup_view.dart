@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import '../controllers/signup_controller.dart';
 import '../widgets/signup_form.dart';
 import '../../../core/utils/assets.dart';
+import '../../../localization/translation_keys.dart';
 
 class SignupView extends GetView<SignupController> {
   const SignupView({super.key});
@@ -54,7 +55,7 @@ class SignupView extends GetView<SignupController> {
                   const SizedBox(height: 24),
                   // Title
                   Text(
-                    'Create Account',
+                    TranslationKeys.signUp.tr,
                     style: TextStyle(
                       color: Color(0xFF3164E6),
                       fontSize: 28,
@@ -65,7 +66,7 @@ class SignupView extends GetView<SignupController> {
                   const SizedBox(height: 8),
                   // Subtitle
                   Text(
-                    'Join WorkConnect and start earning',
+                    'join_workconnect_and_start_earning'.tr,
                     style: TextStyle(
                       color: Color(0xFF697282),
                       fontSize: 16,
@@ -84,7 +85,7 @@ class SignupView extends GetView<SignupController> {
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 16),
                         child: Text(
-                          'OR',
+                          'or'.tr,
                           style: TextStyle(
                             color: Color(0xFF697282),
                             fontSize: 14,
@@ -119,7 +120,7 @@ class SignupView extends GetView<SignupController> {
                           ),
                           const SizedBox(width: 8),
                           Text(
-                            'Continue with Google',
+                            'continue_with_google'.tr,
                             style: TextStyle(
                               color: Color(0xFF101727),
                               fontSize: 16,
@@ -138,14 +139,14 @@ class SignupView extends GetView<SignupController> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Text(
-                          'Already have an account? ',
+                          'already_have_account'.tr,
                           style: TextStyle(
                             color: Color(0xFF697282),
                             fontSize: 14,
                           ),
                         ),
                         Text(
-                          'Sign in here',
+                          'sign_in_here'.tr,
                           style: TextStyle(
                             color: Color(0xFF3164E6),
                             fontSize: 14,

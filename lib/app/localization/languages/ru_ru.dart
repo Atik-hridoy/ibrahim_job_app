@@ -41,6 +41,16 @@ const Map<String, String> ruRU = {
   'skip': 'Пропустить',
   'next': 'Далее',
   'get_started': 'Начать',
+  'or': 'ИЛИ',
+  'continue_with_google': 'Продолжить с Google',
+  'already_have_account': 'Уже есть аккаунт? ',
+  'sign_in_here': 'Войти здесь',
+  'join_workconnect_and_start_earning': 'Присоединитесь к WorkConnect и начните зарабатывать',
+  'how_do_you_want_to_use_xtra': 'Как вы хотите использовать XTRA?',
+  'find_nearby_jobs_and_get_paid_securely': 'Найдите работу рядом и получайте деньги безопасно.',
+  'post_jobs_hire_workers': 'Опубликуйте вакансии, нанимайте рабочих',
+  'enter_6_digit_code_sent_to_phone': 'Введите 6-значный код, отправленный на ваш телефон.',
+  'resend_otp_in': 'Отправить OTP повторно через ',
 
   // User Roles
   'job_seeker': 'Соискатель',

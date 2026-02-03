@@ -41,6 +41,16 @@ const Map<String, String> heIL = {
   'skip': 'דלג',
   'next': 'הבא',
   'get_started': 'התחל',
+  'or': 'או',
+  'continue_with_google': 'המשך עם Google',
+  'already_have_account': 'כבר יש לך חשבון? ',
+  'sign_in_here': 'התחבר כאן',
+  'join_workconnect_and_start_earning': 'הצטרף ל-WorkConnect והתחל להרוויח',
+  'how_do_you_want_to_use_xtra': 'איך אתה רוצה להשתמש ב-XTRA?',
+  'find_nearby_jobs_and_get_paid_securely': 'מצא עבודות קרובות וקבל כסף בבטחה.',
+  'post_jobs_hire_workers': 'פרסם משרות, שכור עובדים',
+  'enter_6_digit_code_sent_to_phone': 'הזן את הקוד בן 6 הספרות שנשלח לטלפון שלך.',
+  'resend_otp_in': 'שלח OTP שוב בעוד ',
 
   // User Roles
   'job_seeker': 'מחפש עבודה',

@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import '../controllers/role_selection_controller.dart';
 import '../widgets/role_card.dart';
 import '../../../core/utils/assets.dart';
+import '../../../localization/translation_keys.dart';
 
 class RoleSelectionView extends GetView<RoleSelectionController> {
   const RoleSelectionView({super.key});
@@ -84,7 +85,7 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
                   SizedBox(
                     width: 325,
                     child: Text(
-                      'Choose Role',
+                      TranslationKeys.selectRole.tr,
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Color(0xFF3164E6),
@@ -100,7 +101,7 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
                   SizedBox(
                     width: 339,
                     child: Text(
-                      'How do you want to use XTRA?',
+                      'how_do_you_want_to_use_xtra'.tr,
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Color(0xFF697282),
@@ -115,8 +116,8 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
                   // Role cards
                   Obx(
                     () => RoleCard(
-                      title: 'Job Seeker',
-                      description: 'Find nearby jobs and get paid securely.',
+                      title: TranslationKeys.jobSeeker.tr,
+                      description: 'find_nearby_jobs_and_get_paid_securely'.tr,
                       icon: Icons.person_search,
                       iconColor: Color(0xFFDBEAFE),
                       isSelected: controller.selectedRole.value == 'job_seeker',
@@ -126,8 +127,8 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
                   const SizedBox(height: 16),
                   Obx(
                     () => RoleCard(
-                      title: 'Business Owner',
-                      description: 'Post jobs, hire workers',
+                      title: TranslationKeys.businessOwner.tr,
+                      description: 'post_jobs_hire_workers'.tr,
                       iconImage: Assets.businessOwnerLogo,
                       iconColor: Color(0xFFFFFBEB),
                       isSelected:
@@ -164,7 +165,7 @@ class RoleSelectionView extends GetView<RoleSelectionController> {
                       ),
                       child: Center(
                         child: Text(
-                          'Continue',
+                          TranslationKeys.continueText.tr,
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             color: Colors.white,

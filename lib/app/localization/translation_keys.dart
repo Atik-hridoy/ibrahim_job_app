@@ -42,6 +42,16 @@ class TranslationKeys {
   static const String skip = 'skip';
   static const String next = 'next';
   static const String getStarted = 'get_started';
+  static const String or = 'or';
+  static const String continueWithGoogle = 'continue_with_google';
+  static const String alreadyHaveAccount = 'already_have_account';
+  static const String signInHere = 'sign_in_here';
+  static const String joinWorkconnectAndStartEarning = 'join_workconnect_and_start_earning';
+  static const String howDoYouWantToUseXtra = 'how_do_you_want_to_use_xtra';
+  static const String findNearbyJobsAndGetPaidSecurely = 'find_nearby_jobs_and_get_paid_securely';
+  static const String postJobsHireWorkers = 'post_jobs_hire_workers';
+  static const String enter6DigitCodeSentToPhone = 'enter_6_digit_code_sent_to_phone';
+  static const String resendOtpIn = 'resend_otp_in';
 
   // User Roles
   static const String jobSeeker = 'job_seeker';
