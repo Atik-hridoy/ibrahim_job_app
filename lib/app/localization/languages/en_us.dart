@@ -1,0 +1,245 @@
+/// English (US) translations
+const Map<String, String> enUS = {
+  // Common
+  'app_name': 'Job App',
+  'welcome': 'Welcome',
+  'continue': 'Continue',
+  'cancel': 'Cancel',
+  'save': 'Save',
+  'delete': 'Delete',
+  'edit': 'Edit',
+  'done': 'Done',
+  'loading': 'Loading...',
+  'error': 'Error',
+  'success': 'Success',
+  'retry': 'Retry',
+  'ok': 'OK',
+  'yes': 'Yes',
+  'no': 'No',
+  'search': 'Search',
+  'filter': 'Filter',
+  'apply': 'Apply',
+  'reset': 'Reset',
+  'view_all': 'View All',
+  'see_more': 'See More',
+  'see_less': 'See Less',
+
+  // Authentication
+  'sign_in': 'Sign In',
+  'sign_up': 'Sign Up',
+  'sign_out': 'Sign Out',
+  'email': 'Email',
+  'password': 'Password',
+  'confirm_password': 'Confirm Password',
+  'forgot_password': 'Forgot Password?',
+  'reset_password': 'Reset Password',
+  'phone_number': 'Phone Number',
+  'verify_otp': 'Verify OTP',
+  'resend_otp': 'Resend OTP',
+
+  // Onboarding
+  'skip': 'Skip',
+  'next': 'Next',
+  'get_started': 'Get Started',
+
+  // User Roles
+  'job_seeker': 'Job Seeker',
+  'business_owner': 'Business Owner',
+  'select_role': 'Select Your Role',
+
+  // Navigation
+  'home': 'Home',
+  'jobs': 'Jobs',
+  'my_jobs': 'My Jobs',
+  'inbox': 'Inbox',
+  'profile': 'Profile',
+  'notifications': 'Notifications',
+  'settings': 'Settings',
+
+  // Job Seeker - Home
+  'find_your_dream_job': 'Find Your Dream Job',
+  'search_jobs': 'Search Jobs',
+  'recent_jobs': 'Recent Jobs',
+  'recommended_jobs': 'Recommended Jobs',
+  'nearby_jobs': 'Nearby Jobs',
+
+  // Job Seeker - Jobs
+  'all_jobs': 'All Jobs',
+  'active_jobs': 'Active',
+  'completed_jobs': 'Completed',
+  'applied_jobs': 'Applied',
+  'saved_jobs': 'Saved',
+  'job_details': 'Job Details',
+  'apply_now': 'Apply Now',
+  'save_job': 'Save Job',
+  'unsave_job': 'Unsave Job',
+  'share_job': 'Share Job',
+
+  // Job Details
+  'job_description': 'Job Description',
+  'requirements': 'Requirements',
+  'location': 'Location',
+  'salary': 'Salary',
+  'job_type': 'Job Type',
+  'experience': 'Experience',
+  'education': 'Education',
+  'skills': 'Skills',
+  'benefits': 'Benefits',
+  'company_info': 'Company Information',
+  'contact_info': 'Contact Information',
+  'get_directions': 'Get Directions',
+  'check_in_now': 'Check In Now',
+  'check_out': 'Check Out',
+  'view_on_map': 'View on Map',
+
+  // Job Status
+  'pending': 'Pending',
+  'approved': 'Approved',
+  'rejected': 'Rejected',
+  'in_progress': 'In Progress',
+  'completed': 'Completed',
+  'cancelled': 'Cancelled',
+
+  // Profile
+  'personal_info': 'Personal Information',
+  'edit_profile': 'Edit Profile',
+  'change_password': 'Change Password',
+  'language': 'Language',
+  'notification_settings': 'Notification Settings',
+  'privacy_policy': 'Privacy Policy',
+  'terms_conditions': 'Terms & Conditions',
+  'help_support': 'Help & Support',
+  'about_us': 'About Us',
+  'rate_app': 'Rate App',
+  'share_app': 'Share App',
+  'logout': 'Logout',
+
+  // Personal Info
+  'first_name': 'First Name',
+  'last_name': 'Last Name',
+  'full_name': 'Full Name',
+  'date_of_birth': 'Date of Birth',
+  'gender': 'Gender',
+  'male': 'Male',
+  'female': 'Female',
+  'other': 'Other',
+  'address': 'Address',
+  'city': 'City',
+  'state': 'State',
+  'country': 'Country',
+  'zip_code': 'ZIP Code',
+  'bio': 'Bio',
+  'profile_photo': 'Profile Photo',
+  'upload_photo': 'Upload Photo',
+  'change_photo': 'Change Photo',
+  'remove_photo': 'Remove Photo',
+
+  // Job Preferences
+  'job_preferences': 'Job Preferences',
+  'preferred_job_type': 'Preferred Job Type',
+  'preferred_location': 'Preferred Location',
+  'expected_salary': 'Expected Salary',
+  'availability': 'Availability',
+  'work_experience': 'Work Experience',
+
+  // Attendance
+  'attendance': 'Attendance',
+  'check_in': 'Check In',
+  'check_in_time': 'Check In Time',
+  'check_out_time': 'Check Out Time',
+  'total_hours': 'Total Hours',
+  'attendance_history': 'Attendance History',
+
+  // Inbox & Chat
+  'messages': 'Messages',
+  'new_message': 'New Message',
+  'type_message': 'Type a message...',
+  'send_message': 'Send',
+  'no_messages': 'No messages yet',
+  'online': 'Online',
+  'offline': 'Offline',
+  'typing': 'Typing...',
+
+  // Notifications
+  'no_notifications': 'No notifications',
+  'mark_as_read': 'Mark as Read',
+  'mark_all_as_read': 'Mark All as Read',
+  'clear_all': 'Clear All',
+
+  // Business Owner
+  'dashboard': 'Dashboard',
+  'post_job': 'Post Job',
+  'manage_jobs': 'Manage Jobs',
+  'applicants': 'Applicants',
+  'employees': 'Employees',
+  'reviews': 'Reviews',
+  'analytics': 'Analytics',
+  'business_profile': 'Business Profile',
+  'business_name': 'Business Name',
+  'business_type': 'Business Type',
+  'business_description': 'Business Description',
+  'business_address': 'Business Address',
+  'business_phone': 'Business Phone',
+  'business_email': 'Business Email',
+  'business_website': 'Business Website',
+
+  // Statistics
+  'total_jobs': 'Total Jobs',
+  'total_applicants': 'Total Applicants',
+  'total_employees': 'Total Employees',
+  'total_reviews': 'Total Reviews',
+  'average_rating': 'Average Rating',
+
+  // Reviews
+  'rating': 'Rating',
+  'write_review': 'Write a Review',
+  'submit_review': 'Submit Review',
+  'no_reviews': 'No reviews yet',
+
+  // Filters
+  'sort_by': 'Sort By',
+  'job_categories': 'Job Categories',
+  'pay_range': 'Pay Range',
+  'distance': 'Distance',
+  'date_range': 'Date Range',
+  'shift_duration': 'Shift Duration',
+  'newest': 'Newest',
+  'oldest': 'Oldest',
+  'highest_pay': 'Highest Pay',
+  'lowest_pay': 'Lowest Pay',
+  'nearest': 'Nearest',
+
+  // Time
+  'today': 'Today',
+  'yesterday': 'Yesterday',
+  'this_week': 'This Week',
+  'this_month': 'This Month',
+  'last_month': 'Last Month',
+  'custom': 'Custom',
+  'start_date': 'Start Date',
+  'end_date': 'End Date',
+
+  // Validation Messages
+  'field_required': 'This field is required',
+  'invalid_email': 'Invalid email address',
+  'invalid_phone': 'Invalid phone number',
+  'password_too_short': 'Password must be at least 8 characters',
+  'passwords_not_match': 'Passwords do not match',
+  'invalid_otp': 'Invalid OTP',
+
+  // Error Messages
+  'something_went_wrong': 'Something went wrong',
+  'no_internet_connection': 'No internet connection',
+  'server_error': 'Server error',
+  'not_found': 'Not found',
+  'unauthorized': 'Unauthorized',
+  'forbidden': 'Forbidden',
+
+  // Success Messages
+  'profile_updated': 'Profile updated successfully',
+  'job_applied': 'Job applied successfully',
+  'job_saved': 'Job saved successfully',
+  'message_sent': 'Message sent successfully',
+  'review_submitted': 'Review submitted successfully',
+  'password_changed': 'Password changed successfully',
+};

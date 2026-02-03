@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controllers/language_controller.dart';
-import '../widgets/language_header.dart';
-import '../widgets/language_item.dart';
+import '../../../../localization/locale_service.dart';
+import '../../../../localization/translation_keys.dart';
 
 class LanguageView extends GetView<LanguageController> {
   const LanguageView({super.key});
@@ -11,10 +11,25 @@ class LanguageView extends GetView<LanguageController> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        elevation: 0,
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back, color: Colors.black),
+          onPressed: controller.onBack,
+        ),
+        title: Text(
+          TranslationKeys.language.tr,
+          style: const TextStyle(
+            color: Colors.black,
+            fontSize: 20,
+            fontWeight: FontWeight.w600,
+          ),
+        ),
+      ),
       body: SafeArea(
         child: Column(
           children: [
-            const LanguageHeader(),
             Expanded(
               child: SingleChildScrollView(
                 child: Padding(
@@ -43,10 +58,13 @@ class LanguageView extends GetView<LanguageController> {
                     ),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
-                      children: controller.languages.asMap().entries.map((entry) {
+                      children: LocaleService.supportedLocales
+                          .asMap()
+                          .entries
+                          .map((entry) {
                         final index = entry.key;
-                        final language = entry.value;
-                        
+                        final locale = entry.value;
+
                         return Column(
                           children: [
                             if (index > 0)
@@ -55,15 +73,48 @@ class LanguageView extends GetView<LanguageController> {
                                 thickness: 1.24,
                                 color: Color(0xFFF8FAFB),
                               ),
-                            Obx(() => LanguageItem(
-                                  flag: language['flag'] as String,
-                                  name: language['name'] as String,
-                                  nativeName: language['nativeName'] as String,
-                                  isSelected: controller.selectedLanguage.value ==
-                                      language['name'],
-                                  onTap: () => controller.selectLanguage(
-                                      language['name'] as String),
-                                )),
+                            Obx(() {
+                              final isSelected =
+                                  controller.selectedLanguage.value == locale;
+                              return ListTile(
+                                contentPadding: const EdgeInsets.symmetric(
+                                  horizontal: 16,
+                                  vertical: 12,
+                                ),
+                                title: Text(
+                                  locale.nativeName,
+                                  style: TextStyle(
+                                    fontSize: 16,
+                                    fontWeight: isSelected
+                                        ? FontWeight.w600
+                                        : FontWeight.w400,
+                                    color: isSelected
+                                        ? Colors.blue
+                                        : Colors.black87,
+                                  ),
+                                ),
+                                subtitle: Text(
+                                  locale.name,
+                                  style: TextStyle(
+                                    fontSize: 14,
+                                    color: Colors.grey[600],
+                                  ),
+                                ),
+                                trailing: isSelected
+                                    ? const Icon(
+                                        Icons.check_circle,
+                                        color: Colors.blue,
+                                        size: 24,
+                                      )
+                                    : const Icon(
+                                        Icons.circle_outlined,
+                                        color: Colors.grey,
+                                        size: 24,
+                                      ),
+                                onTap: () =>
+                                    controller.selectLanguage(locale),
+                              );
+                            }),
                           ],
                         );
                       }).toList(),
@@ -87,9 +138,9 @@ class LanguageView extends GetView<LanguageController> {
                     ),
                     elevation: 0,
                   ),
-                  child: const Text(
-                    'Save Preference',
-                    style: TextStyle(
+                  child: Text(
+                    TranslationKeys.save.tr,
+                    style: const TextStyle(
                       color: Colors.white,
                       fontSize: 16,
                       fontFamily: 'Arial',

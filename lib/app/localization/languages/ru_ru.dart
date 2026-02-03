@@ -1,0 +1,245 @@
+/// Russian (Russia) translations
+const Map<String, String> ruRU = {
+  // Common
+  'app_name': 'Приложение для работы',
+  'welcome': 'Добро пожаловать',
+  'continue': 'Продолжить',
+  'cancel': 'Отмена',
+  'save': 'Сохранить',
+  'delete': 'Удалить',
+  'edit': 'Редактировать',
+  'done': 'Готово',
+  'loading': 'Загрузка...',
+  'error': 'Ошибка',
+  'success': 'Успешно',
+  'retry': 'Повторить',
+  'ok': 'ОК',
+  'yes': 'Да',
+  'no': 'Нет',
+  'search': 'Поиск',
+  'filter': 'Фильтр',
+  'apply': 'Применить',
+  'reset': 'Сброс',
+  'view_all': 'Показать все',
+  'see_more': 'Показать больше',
+  'see_less': 'Показать меньше',
+
+  // Authentication
+  'sign_in': 'Вход',
+  'sign_up': 'Регистрация',
+  'sign_out': 'Выход',
+  'email': 'Электронная почта',
+  'password': 'Пароль',
+  'confirm_password': 'Подтвердить пароль',
+  'forgot_password': 'Забыли пароль?',
+  'reset_password': 'Сбросить пароль',
+  'phone_number': 'Номер телефона',
+  'verify_otp': 'Проверить OTP',
+  'resend_otp': 'Отправить OTP повторно',
+
+  // Onboarding
+  'skip': 'Пропустить',
+  'next': 'Далее',
+  'get_started': 'Начать',
+
+  // User Roles
+  'job_seeker': 'Соискатель',
+  'business_owner': 'Владелец бизнеса',
+  'select_role': 'Выберите вашу роль',
+
+  // Navigation
+  'home': 'Главная',
+  'jobs': 'Вакансии',
+  'my_jobs': 'Мои вакансии',
+  'inbox': 'Входящие',
+  'profile': 'Профиль',
+  'notifications': 'Уведомления',
+  'settings': 'Настройки',
+
+  // Job Seeker - Home
+  'find_your_dream_job': 'Найдите работу своей мечты',
+  'search_jobs': 'Поиск вакансий',
+  'recent_jobs': 'Недавние вакансии',
+  'recommended_jobs': 'Рекомендуемые вакансии',
+  'nearby_jobs': 'Вакансии рядом',
+
+  // Job Seeker - Jobs
+  'all_jobs': 'Все вакансии',
+  'active_jobs': 'Активные',
+  'completed_jobs': 'Завершенные',
+  'applied_jobs': 'Подано заявок',
+  'saved_jobs': 'Сохраненные',
+  'job_details': 'Детали вакансии',
+  'apply_now': 'Подать заявку',
+  'save_job': 'Сохранить вакансию',
+  'unsave_job': 'Удалить из сохраненных',
+  'share_job': 'Поделиться вакансией',
+
+  // Job Details
+  'job_description': 'Описание вакансии',
+  'requirements': 'Требования',
+  'location': 'Местоположение',
+  'salary': 'Зарплата',
+  'job_type': 'Тип работы',
+  'experience': 'Опыт',
+  'education': 'Образование',
+  'skills': 'Навыки',
+  'benefits': 'Преимущества',
+  'company_info': 'Информация о компании',
+  'contact_info': 'Контактная информация',
+  'get_directions': 'Получить маршрут',
+  'check_in_now': 'Отметиться сейчас',
+  'check_out': 'Отметиться на выход',
+  'view_on_map': 'Посмотреть на карте',
+
+  // Job Status
+  'pending': 'Ожидание',
+  'approved': 'Одобрено',
+  'rejected': 'Отклонено',
+  'in_progress': 'В процессе',
+  'completed': 'Завершено',
+  'cancelled': 'Отменено',
+
+  // Profile
+  'personal_info': 'Личная информация',
+  'edit_profile': 'Редактировать профиль',
+  'change_password': 'Изменить пароль',
+  'language': 'Язык',
+  'notification_settings': 'Настройки уведомлений',
+  'privacy_policy': 'Политика конфиденциальности',
+  'terms_conditions': 'Условия использования',
+  'help_support': 'Помощь и поддержка',
+  'about_us': 'О нас',
+  'rate_app': 'Оценить приложение',
+  'share_app': 'Поделиться приложением',
+  'logout': 'Выход',
+
+  // Personal Info
+  'first_name': 'Имя',
+  'last_name': 'Фамилия',
+  'full_name': 'Полное имя',
+  'date_of_birth': 'Дата рождения',
+  'gender': 'Пол',
+  'male': 'Мужской',
+  'female': 'Женский',
+  'other': 'Другое',
+  'address': 'Адрес',
+  'city': 'Город',
+  'state': 'Область',
+  'country': 'Страна',
+  'zip_code': 'Почтовый индекс',
+  'bio': 'Биография',
+  'profile_photo': 'Фото профиля',
+  'upload_photo': 'Загрузить фото',
+  'change_photo': 'Изменить фото',
+  'remove_photo': 'Удалить фото',
+
+  // Job Preferences
+  'job_preferences': 'Предпочтения по работе',
+  'preferred_job_type': 'Предпочтительный тип работы',
+  'preferred_location': 'Предпочтительное местоположение',
+  'expected_salary': 'Ожидаемая зарплата',
+  'availability': 'Доступность',
+  'work_experience': 'Опыт работы',
+
+  // Attendance
+  'attendance': 'Посещаемость',
+  'check_in': 'Отметиться',
+  'check_in_time': 'Время входа',
+  'check_out_time': 'Время выхода',
+  'total_hours': 'Всего часов',
+  'attendance_history': 'История посещаемости',
+
+  // Inbox & Chat
+  'messages': 'Сообщения',
+  'new_message': 'Новое сообщение',
+  'type_message': 'Введите сообщение...',
+  'send_message': 'Отправить',
+  'no_messages': 'Нет сообщений',
+  'online': 'В сети',
+  'offline': 'Не в сети',
+  'typing': 'Печатает...',
+
+  // Notifications
+  'no_notifications': 'Нет уведомлений',
+  'mark_as_read': 'Отметить как прочитанное',
+  'mark_all_as_read': 'Отметить все как прочитанные',
+  'clear_all': 'Очистить все',
+
+  // Business Owner
+  'dashboard': 'Панель управления',
+  'post_job': 'Опубликовать вакансию',
+  'manage_jobs': 'Управлять вакансиями',
+  'applicants': 'Кандидаты',
+  'employees': 'Сотрудники',
+  'reviews': 'Отзывы',
+  'analytics': 'Аналитика',
+  'business_profile': 'Профиль компании',
+  'business_name': 'Название компании',
+  'business_type': 'Тип бизнеса',
+  'business_description': 'Описание компании',
+  'business_address': 'Адрес компании',
+  'business_phone': 'Телефон компании',
+  'business_email': 'Email компании',
+  'business_website': 'Веб-сайт компании',
+
+  // Statistics
+  'total_jobs': 'Всего вакансий',
+  'total_applicants': 'Всего кандидатов',
+  'total_employees': 'Всего сотрудников',
+  'total_reviews': 'Всего отзывов',
+  'average_rating': 'Средняя оценка',
+
+  // Reviews
+  'rating': 'Оценка',
+  'write_review': 'Написать отзыв',
+  'submit_review': 'Отправить отзыв',
+  'no_reviews': 'Нет отзывов',
+
+  // Filters
+  'sort_by': 'Сортировать по',
+  'job_categories': 'Категории вакансий',
+  'pay_range': 'Диапазон зарплаты',
+  'distance': 'Расстояние',
+  'date_range': 'Диапазон дат',
+  'shift_duration': 'Продолжительность смены',
+  'newest': 'Новейшие',
+  'oldest': 'Старейшие',
+  'highest_pay': 'Самая высокая зарплата',
+  'lowest_pay': 'Самая низкая зарплата',
+  'nearest': 'Ближайшие',
+
+  // Time
+  'today': 'Сегодня',
+  'yesterday': 'Вчера',
+  'this_week': 'На этой неделе',
+  'this_month': 'В этом месяце',
+  'last_month': 'В прошлом месяце',
+  'custom': 'Пользовательский',
+  'start_date': 'Дата начала',
+  'end_date': 'Дата окончания',
+
+  // Validation Messages
+  'field_required': 'Это поле обязательно',
+  'invalid_email': 'Неверный адрес электронной почты',
+  'invalid_phone': 'Неверный номер телефона',
+  'password_too_short': 'Пароль должен содержать не менее 8 символов',
+  'passwords_not_match': 'Пароли не совпадают',
+  'invalid_otp': 'Неверный OTP',
+
+  // Error Messages
+  'something_went_wrong': 'Что-то пошло не так',
+  'no_internet_connection': 'Нет подключения к интернету',
+  'server_error': 'Ошибка сервера',
+  'not_found': 'Не найдено',
+  'unauthorized': 'Не авторизовано',
+  'forbidden': 'Запрещено',
+
+  // Success Messages
+  'profile_updated': 'Профиль успешно обновлен',
+  'job_applied': 'Заявка успешно подана',
+  'job_saved': 'Вакансия успешно сохранена',
+  'message_sent': 'Сообщение успешно отправлено',
+  'review_submitted': 'Отзыв успешно отправлен',
+  'password_changed': 'Пароль успешно изменен',
+};

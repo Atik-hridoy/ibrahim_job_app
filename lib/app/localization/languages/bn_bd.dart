@@ -1,0 +1,245 @@
+/// Bengali (Bangladesh) translations
+const Map<String, String> bnBD = {
+  // Common
+  'app_name': 'জব অ্যাপ',
+  'welcome': 'স্বাগতম',
+  'continue': 'চালিয়ে যান',
+  'cancel': 'বাতিল',
+  'save': 'সংরক্ষণ',
+  'delete': 'মুছুন',
+  'edit': 'সম্পাদনা',
+  'done': 'সম্পন্ন',
+  'loading': 'লোড হচ্ছে...',
+  'error': 'ত্রুটি',
+  'success': 'সফল',
+  'retry': 'পুনরায় চেষ্টা করুন',
+  'ok': 'ঠিক আছে',
+  'yes': 'হ্যাঁ',
+  'no': 'না',
+  'search': 'খুঁজুন',
+  'filter': 'ফিল্টার',
+  'apply': 'প্রয়োগ করুন',
+  'reset': 'রিসেট',
+  'view_all': 'সব দেখুন',
+  'see_more': 'আরও দেখুন',
+  'see_less': 'কম দেখুন',
+
+  // Authentication
+  'sign_in': 'সাইন ইন',
+  'sign_up': 'সাইন আপ',
+  'sign_out': 'সাইন আউট',
+  'email': 'ইমেইল',
+  'password': 'পাসওয়ার্ড',
+  'confirm_password': 'পাসওয়ার্ড নিশ্চিত করুন',
+  'forgot_password': 'পাসওয়ার্ড ভুলে গেছেন?',
+  'reset_password': 'পাসওয়ার্ড রিসেট করুন',
+  'phone_number': 'ফোন নম্বর',
+  'verify_otp': 'OTP যাচাই করুন',
+  'resend_otp': 'OTP পুনরায় পাঠান',
+
+  // Onboarding
+  'skip': 'এড়িয়ে যান',
+  'next': 'পরবর্তী',
+  'get_started': 'শুরু করুন',
+
+  // User Roles
+  'job_seeker': 'চাকরিপ্রার্থী',
+  'business_owner': 'ব্যবসার মালিক',
+  'select_role': 'আপনার ভূমিকা নির্বাচন করুন',
+
+  // Navigation
+  'home': 'হোম',
+  'jobs': 'চাকরি',
+  'my_jobs': 'আমার চাকরি',
+  'inbox': 'ইনবক্স',
+  'profile': 'প্রোফাইল',
+  'notifications': 'বিজ্ঞপ্তি',
+  'settings': 'সেটিংস',
+
+  // Job Seeker - Home
+  'find_your_dream_job': 'আপনার স্বপ্নের চাকরি খুঁজুন',
+  'search_jobs': 'চাকরি খুঁজুন',
+  'recent_jobs': 'সাম্প্রতিক চাকরি',
+  'recommended_jobs': 'প্রস্তাবিত চাকরি',
+  'nearby_jobs': 'কাছাকাছি চাকরি',
+
+  // Job Seeker - Jobs
+  'all_jobs': 'সব চাকরি',
+  'active_jobs': 'সক্রিয়',
+  'completed_jobs': 'সম্পন্ন',
+  'applied_jobs': 'আবেদনকৃত',
+  'saved_jobs': 'সংরক্ষিত',
+  'job_details': 'চাকরির বিবরণ',
+  'apply_now': 'এখনই আবেদন করুন',
+  'save_job': 'চাকরি সংরক্ষণ করুন',
+  'unsave_job': 'সংরক্ষণ বাতিল করুন',
+  'share_job': 'চাকরি শেয়ার করুন',
+
+  // Job Details
+  'job_description': 'চাকরির বিবরণ',
+  'requirements': 'প্রয়োজনীয়তা',
+  'location': 'অবস্থান',
+  'salary': 'বেতন',
+  'job_type': 'চাকরির ধরন',
+  'experience': 'অভিজ্ঞতা',
+  'education': 'শিক্ষা',
+  'skills': 'দক্ষতা',
+  'benefits': 'সুবিধা',
+  'company_info': 'কোম্পানির তথ্য',
+  'contact_info': 'যোগাযোগের তথ্য',
+  'get_directions': 'দিকনির্দেশনা পান',
+  'check_in_now': 'এখনই চেক ইন করুন',
+  'check_out': 'চেক আউট',
+  'view_on_map': 'মানচিত্রে দেখুন',
+
+  // Job Status
+  'pending': 'অপেক্ষমাণ',
+  'approved': 'অনুমোদিত',
+  'rejected': 'প্রত্যাখ্যাত',
+  'in_progress': 'চলমান',
+  'completed': 'সম্পন্ন',
+  'cancelled': 'বাতিল',
+
+  // Profile
+  'personal_info': 'ব্যক্তিগত তথ্য',
+  'edit_profile': 'প্রোফাইল সম্পাদনা',
+  'change_password': 'পাসওয়ার্ড পরিবর্তন',
+  'language': 'ভাষা',
+  'notification_settings': 'বিজ্ঞপ্তি সেটিংস',
+  'privacy_policy': 'গোপনীয়তা নীতি',
+  'terms_conditions': 'শর্তাবলী',
+  'help_support': 'সাহায্য ও সহায়তা',
+  'about_us': 'আমাদের সম্পর্কে',
+  'rate_app': 'অ্যাপ রেট করুন',
+  'share_app': 'অ্যাপ শেয়ার করুন',
+  'logout': 'লগআউট',
+
+  // Personal Info
+  'first_name': 'প্রথম নাম',
+  'last_name': 'শেষ নাম',
+  'full_name': 'পূর্ণ নাম',
+  'date_of_birth': 'জন্ম তারিখ',
+  'gender': 'লিঙ্গ',
+  'male': 'পুরুষ',
+  'female': 'মহিলা',
+  'other': 'অন্যান্য',
+  'address': 'ঠিকানা',
+  'city': 'শহর',
+  'state': 'রাজ্য',
+  'country': 'দেশ',
+  'zip_code': 'জিপ কোড',
+  'bio': 'জীবনী',
+  'profile_photo': 'প্রোফাইল ছবি',
+  'upload_photo': 'ছবি আপলোড করুন',
+  'change_photo': 'ছবি পরিবর্তন করুন',
+  'remove_photo': 'ছবি সরান',
+
+  // Job Preferences
+  'job_preferences': 'চাকরির পছন্দ',
+  'preferred_job_type': 'পছন্দের চাকরির ধরন',
+  'preferred_location': 'পছন্দের অবস্থান',
+  'expected_salary': 'প্রত্যাশিত বেতন',
+  'availability': 'উপলব্ধতা',
+  'work_experience': 'কাজের অভিজ্ঞতা',
+
+  // Attendance
+  'attendance': 'উপস্থিতি',
+  'check_in': 'চেক ইন',
+  'check_in_time': 'চেক ইন সময়',
+  'check_out_time': 'চেক আউট সময়',
+  'total_hours': 'মোট ঘন্টা',
+  'attendance_history': 'উপস্থিতির ইতিহাস',
+
+  // Inbox & Chat
+  'messages': 'বার্তা',
+  'new_message': 'নতুন বার্তা',
+  'type_message': 'একটি বার্তা লিখুন...',
+  'send_message': 'পাঠান',
+  'no_messages': 'এখনও কোন বার্তা নেই',
+  'online': 'অনলাইন',
+  'offline': 'অফলাইন',
+  'typing': 'টাইপ করছে...',
+
+  // Notifications
+  'no_notifications': 'কোন বিজ্ঞপ্তি নেই',
+  'mark_as_read': 'পঠিত হিসাবে চিহ্নিত করুন',
+  'mark_all_as_read': 'সব পঠিত হিসাবে চিহ্নিত করুন',
+  'clear_all': 'সব মুছুন',
+
+  // Business Owner
+  'dashboard': 'ড্যাশবোর্ড',
+  'post_job': 'চাকরি পোস্ট করুন',
+  'manage_jobs': 'চাকরি পরিচালনা',
+  'applicants': 'আবেদনকারী',
+  'employees': 'কর্মচারী',
+  'reviews': 'পর্যালোচনা',
+  'analytics': 'বিশ্লেষণ',
+  'business_profile': 'ব্যবসায়িক প্রোফাইল',
+  'business_name': 'ব্যবসার নাম',
+  'business_type': 'ব্যবসার ধরন',
+  'business_description': 'ব্যবসার বিবরণ',
+  'business_address': 'ব্যবসার ঠিকানা',
+  'business_phone': 'ব্যবসার ফোন',
+  'business_email': 'ব্যবসার ইমেইল',
+  'business_website': 'ব্যবসার ওয়েবসাইট',
+
+  // Statistics
+  'total_jobs': 'মোট চাকরি',
+  'total_applicants': 'মোট আবেদনকারী',
+  'total_employees': 'মোট কর্মচারী',
+  'total_reviews': 'মোট পর্যালোচনা',
+  'average_rating': 'গড় রেটিং',
+
+  // Reviews
+  'rating': 'রেটিং',
+  'write_review': 'একটি পর্যালোচনা লিখুন',
+  'submit_review': 'পর্যালোচনা জমা দিন',
+  'no_reviews': 'এখনও কোন পর্যালোচনা নেই',
+
+  // Filters
+  'sort_by': 'সাজান',
+  'job_categories': 'চাকরির বিভাগ',
+  'pay_range': 'বেতন পরিসীমা',
+  'distance': 'দূরত্ব',
+  'date_range': 'তারিখ পরিসীমা',
+  'shift_duration': 'শিফটের সময়কাল',
+  'newest': 'নতুনতম',
+  'oldest': 'পুরাতন',
+  'highest_pay': 'সর্বোচ্চ বেতন',
+  'lowest_pay': 'সর্বনিম্ন বেতন',
+  'nearest': 'নিকটতম',
+
+  // Time
+  'today': 'আজ',
+  'yesterday': 'গতকাল',
+  'this_week': 'এই সপ্তাহ',
+  'this_month': 'এই মাস',
+  'last_month': 'গত মাস',
+  'custom': 'কাস্টম',
+  'start_date': 'শুরুর তারিখ',
+  'end_date': 'শেষ তারিখ',
+
+  // Validation Messages
+  'field_required': 'এই ক্ষেত্রটি প্রয়োজনীয়',
+  'invalid_email': 'অবৈধ ইমেইল ঠিকানা',
+  'invalid_phone': 'অবৈধ ফোন নম্বর',
+  'password_too_short': 'পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে',
+  'passwords_not_match': 'পাসওয়ার্ড মিলছে না',
+  'invalid_otp': 'অবৈধ OTP',
+
+  // Error Messages
+  'something_went_wrong': 'কিছু ভুল হয়েছে',
+  'no_internet_connection': 'ইন্টারনেট সংযোগ নেই',
+  'server_error': 'সার্ভার ত্রুটি',
+  'not_found': 'পাওয়া যায়নি',
+  'unauthorized': 'অননুমোদিত',
+  'forbidden': 'নিষিদ্ধ',
+
+  // Success Messages
+  'profile_updated': 'প্রোফাইল সফলভাবে আপডেট হয়েছে',
+  'job_applied': 'চাকরিতে সফলভাবে আবেদন করা হয়েছে',
+  'job_saved': 'চাকরি সফলভাবে সংরক্ষিত হয়েছে',
+  'message_sent': 'বার্তা সফলভাবে পাঠানো হয়েছে',
+  'review_submitted': 'পর্যালোচনা সফলভাবে জমা দেওয়া হয়েছে',
+  'password_changed': 'পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে',
+};

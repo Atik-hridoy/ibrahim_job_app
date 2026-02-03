@@ -1,0 +1,245 @@
+/// Hebrew (Israel) translations
+const Map<String, String> heIL = {
+  // Common
+  'app_name': 'אפליקציית עבודה',
+  'welcome': 'ברוכים הבאים',
+  'continue': 'המשך',
+  'cancel': 'ביטול',
+  'save': 'שמור',
+  'delete': 'מחק',
+  'edit': 'ערוך',
+  'done': 'בוצע',
+  'loading': 'טוען...',
+  'error': 'שגיאה',
+  'success': 'הצליח',
+  'retry': 'נסה שוב',
+  'ok': 'אישור',
+  'yes': 'כן',
+  'no': 'לא',
+  'search': 'חיפוש',
+  'filter': 'סנן',
+  'apply': 'החל',
+  'reset': 'אפס',
+  'view_all': 'הצג הכל',
+  'see_more': 'הצג עוד',
+  'see_less': 'הצג פחות',
+
+  // Authentication
+  'sign_in': 'כניסה',
+  'sign_up': 'הרשמה',
+  'sign_out': 'יציאה',
+  'email': 'דוא"ל',
+  'password': 'סיסמה',
+  'confirm_password': 'אשר סיסמה',
+  'forgot_password': 'שכחת סיסמה?',
+  'reset_password': 'אפס סיסמה',
+  'phone_number': 'מספר טלפון',
+  'verify_otp': 'אמת OTP',
+  'resend_otp': 'שלח OTP שוב',
+
+  // Onboarding
+  'skip': 'דלג',
+  'next': 'הבא',
+  'get_started': 'התחל',
+
+  // User Roles
+  'job_seeker': 'מחפש עבודה',
+  'business_owner': 'בעל עסק',
+  'select_role': 'בחר את תפקידך',
+
+  // Navigation
+  'home': 'בית',
+  'jobs': 'משרות',
+  'my_jobs': 'המשרות שלי',
+  'inbox': 'תיבת דואר',
+  'profile': 'פרופיל',
+  'notifications': 'התראות',
+  'settings': 'הגדרות',
+
+  // Job Seeker - Home
+  'find_your_dream_job': 'מצא את עבודת החלומות שלך',
+  'search_jobs': 'חיפוש משרות',
+  'recent_jobs': 'משרות אחרונות',
+  'recommended_jobs': 'משרות מומלצות',
+  'nearby_jobs': 'משרות קרובות',
+
+  // Job Seeker - Jobs
+  'all_jobs': 'כל המשרות',
+  'active_jobs': 'פעיל',
+  'completed_jobs': 'הושלם',
+  'applied_jobs': 'הגשות',
+  'saved_jobs': 'שמור',
+  'job_details': 'פרטי המשרה',
+  'apply_now': 'הגש בקשה עכשיו',
+  'save_job': 'שמור משרה',
+  'unsave_job': 'הסר משמורים',
+  'share_job': 'שתף משרה',
+
+  // Job Details
+  'job_description': 'תיאור המשרה',
+  'requirements': 'דרישות',
+  'location': 'מיקום',
+  'salary': 'משכורת',
+  'job_type': 'סוג משרה',
+  'experience': 'ניסיון',
+  'education': 'השכלה',
+  'skills': 'כישורים',
+  'benefits': 'הטבות',
+  'company_info': 'מידע על החברה',
+  'contact_info': 'פרטי התקשרות',
+  'get_directions': 'קבל הוראות',
+  'check_in_now': 'צא עכשיו',
+  'check_out': 'צא',
+  'view_on_map': 'הצג במפה',
+
+  // Job Status
+  'pending': 'בהמתנה',
+  'approved': 'אושר',
+  'rejected': 'נדחה',
+  'in_progress': 'בתהליך',
+  'completed': 'הושלם',
+  'cancelled': 'בוטל',
+
+  // Profile
+  'personal_info': 'מידע אישי',
+  'edit_profile': 'ערוך פרופיל',
+  'change_password': 'שנה סיסמה',
+  'language': 'שפה',
+  'notification_settings': 'הגדרות התראות',
+  'privacy_policy': 'מדיניות פרטיות',
+  'terms_conditions': 'תנאים והוראות',
+  'help_support': 'עזרה ותמיכה',
+  'about_us': 'אודותינו',
+  'rate_app': 'דרג אפליקציה',
+  'share_app': 'שתף אפליקציה',
+  'logout': 'יציאה',
+
+  // Personal Info
+  'first_name': 'שם פרטי',
+  'last_name': 'שם משפחה',
+  'full_name': 'שם מלא',
+  'date_of_birth': 'תאריך לידה',
+  'gender': 'מין',
+  'male': 'זכר',
+  'female': 'נקבה',
+  'other': 'אחר',
+  'address': 'כתובת',
+  'city': 'עיר',
+  'state': 'מדינה',
+  'country': 'מדינה',
+  'zip_code': 'מיקוד',
+  'bio': 'ביוגרפיה',
+  'profile_photo': 'תמונת פרופיל',
+  'upload_photo': 'העלה תמונה',
+  'change_photo': 'שנה תמונה',
+  'remove_photo': 'הסר תמונה',
+
+  // Job Preferences
+  'job_preferences': 'העדפות משרה',
+  'preferred_job_type': 'סוג משרה מועדף',
+  'preferred_location': 'מיקום מועדף',
+  'expected_salary': 'משכורת צפויה',
+  'availability': 'זמינות',
+  'work_experience': 'ניסיון עבודה',
+
+  // Attendance
+  'attendance': 'נוכחות',
+  'check_in': 'צא',
+  'check_in_time': 'זמן כניסה',
+  'check_out_time': 'זמן יציאה',
+  'total_hours': 'סה"כ שעות',
+  'attendance_history': 'היסטוריית נוכחות',
+
+  // Inbox & Chat
+  'messages': 'הודעות',
+  'new_message': 'הודעה חדשה',
+  'type_message': 'הקלד הודעה...',
+  'send_message': 'שלח',
+  'no_messages': 'אין הודעות',
+  'online': 'מקוון',
+  'offline': 'לא מקוון',
+  'typing': 'מקליד...',
+
+  // Notifications
+  'no_notifications': 'אין התראות',
+  'mark_as_read': 'סמן כנקרא',
+  'mark_all_as_read': 'סמן הכל כנקרא',
+  'clear_all': 'נקה הכל',
+
+  // Business Owner
+  'dashboard': 'לוח בקרה',
+  'post_job': 'פרסם משרה',
+  'manage_jobs': 'נהל משרות',
+  'applicants': 'מועמדים',
+  'employees': 'עובדים',
+  'reviews': 'ביקורות',
+  'analytics': 'ניתוח',
+  'business_profile': 'פרופיל עסקי',
+  'business_name': 'שם העסק',
+  'business_type': 'סוג עסק',
+  'business_description': 'תיאור העסק',
+  'business_address': 'כתובת העסק',
+  'business_phone': 'טלפון העסק',
+  'business_email': 'דוא"ל עסקי',
+  'business_website': 'אתר אינטרנט עסקי',
+
+  // Statistics
+  'total_jobs': 'סה"כ משרות',
+  'total_applicants': 'סה"כ מועמדים',
+  'total_employees': 'סה"כ עובדים',
+  'total_reviews': 'סה"כ ביקורות',
+  'average_rating': 'דירוג ממוצע',
+
+  // Reviews
+  'rating': 'דירוג',
+  'write_review': 'כתוב ביקורת',
+  'submit_review': 'שלח ביקורת',
+  'no_reviews': 'אין ביקורות',
+
+  // Filters
+  'sort_by': 'מיין לפי',
+  'job_categories': 'קטגוריות משרות',
+  'pay_range': 'טווח שכר',
+  'distance': 'מרחק',
+  'date_range': 'טווח תאריכים',
+  'shift_duration': 'משך משמרת',
+  'newest': 'החדשות ביותר',
+  'oldest': 'הישנות ביותר',
+  'highest_pay': 'שכר הגבוה ביותר',
+  'lowest_pay': 'שכר הנמוך ביותר',
+  'nearest': 'הקרובות ביותר',
+
+  // Time
+  'today': 'היום',
+  'yesterday': 'אתמול',
+  'this_week': 'השבוע',
+  'this_month': 'החודש',
+  'last_month': 'החודש שעבר',
+  'custom': 'מותאם אישית',
+  'start_date': 'תאריך התחלה',
+  'end_date': 'תאריך סיום',
+
+  // Validation Messages
+  'field_required': 'שדה זה נדרש',
+  'invalid_email': 'כתובת דוא"ל לא חוקית',
+  'invalid_phone': 'מספר טלפון לא חוקי',
+  'password_too_short': 'הסיסמה חייבת להיות לפחות 8 תווים',
+  'passwords_not_match': 'הסיסמאות אינן תואמות',
+  'invalid_otp': 'OTP לא חוקי',
+
+  // Error Messages
+  'something_went_wrong': 'משהו השתבש',
+  'no_internet_connection': 'אין חיבור לאינטרנט',
+  'server_error': 'שגיאת שרת',
+  'not_found': 'לא נמצא',
+  'unauthorized': 'לא מורשה',
+  'forbidden': 'אסור',
+
+  // Success Messages
+  'profile_updated': 'הפרופיל עודכן בהצלחה',
+  'job_applied': 'הגשת בקשה בהצלחה',
+  'job_saved': 'משרה נשמרה בהצלחה',
+  'message_sent': 'הודעה נשלחה בהצלחה',
+  'review_submitted': 'ביקורת הוגשה בהצלחה',
+  'password_changed': 'סיסמה שונתה בהצלחה',
+};

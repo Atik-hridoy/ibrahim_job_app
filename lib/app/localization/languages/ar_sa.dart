@@ -1,0 +1,245 @@
+/// Arabic (Saudi Arabia) translations
+const Map<String, String> arSA = {
+  // Common
+  'app_name': 'تطبيق الوظائف',
+  'welcome': 'مرحباً',
+  'continue': 'متابعة',
+  'cancel': 'إلغاء',
+  'save': 'حفظ',
+  'delete': 'حذف',
+  'edit': 'تعديل',
+  'done': 'تم',
+  'loading': 'جاري التحميل...',
+  'error': 'خطأ',
+  'success': 'نجح',
+  'retry': 'إعادة المحاولة',
+  'ok': 'موافق',
+  'yes': 'نعم',
+  'no': 'لا',
+  'search': 'بحث',
+  'filter': 'تصفية',
+  'apply': 'تطبيق',
+  'reset': 'إعادة تعيين',
+  'view_all': 'عرض الكل',
+  'see_more': 'عرض المزيد',
+  'see_less': 'عرض أقل',
+
+  // Authentication
+  'sign_in': 'تسجيل الدخول',
+  'sign_up': 'إنشاء حساب',
+  'sign_out': 'تسجيل الخروج',
+  'email': 'البريد الإلكتروني',
+  'password': 'كلمة المرور',
+  'confirm_password': 'تأكيد كلمة المرور',
+  'forgot_password': 'نسيت كلمة المرور؟',
+  'reset_password': 'إعادة تعيين كلمة المرور',
+  'phone_number': 'رقم الهاتف',
+  'verify_otp': 'التحقق من OTP',
+  'resend_otp': 'إعادة إرسال OTP',
+
+  // Onboarding
+  'skip': 'تخطي',
+  'next': 'التالي',
+  'get_started': 'ابدأ',
+
+  // User Roles
+  'job_seeker': 'باحث عن عمل',
+  'business_owner': 'صاحب عمل',
+  'select_role': 'اختر دورك',
+
+  // Navigation
+  'home': 'الرئيسية',
+  'jobs': 'الوظائف',
+  'my_jobs': 'وظائفي',
+  'inbox': 'البريد الوارد',
+  'profile': 'الملف الشخصي',
+  'notifications': 'الإشعارات',
+  'settings': 'الإعدادات',
+
+  // Job Seeker - Home
+  'find_your_dream_job': 'ابحث عن وظيفة أحلامك',
+  'search_jobs': 'البحث عن وظائف',
+  'recent_jobs': 'الوظائف الأخيرة',
+  'recommended_jobs': 'الوظائف الموصى بها',
+  'nearby_jobs': 'الوظائف القريبة',
+
+  // Job Seeker - Jobs
+  'all_jobs': 'جميع الوظائف',
+  'active_jobs': 'نشط',
+  'completed_jobs': 'مكتمل',
+  'applied_jobs': 'تم التقديم',
+  'saved_jobs': 'محفوظ',
+  'job_details': 'تفاصيل الوظيفة',
+  'apply_now': 'قدم الآن',
+  'save_job': 'حفظ الوظيفة',
+  'unsave_job': 'إلغاء الحفظ',
+  'share_job': 'مشاركة الوظيفة',
+
+  // Job Details
+  'job_description': 'وصف الوظيفة',
+  'requirements': 'المتطلبات',
+  'location': 'الموقع',
+  'salary': 'الراتب',
+  'job_type': 'نوع الوظيفة',
+  'experience': 'الخبرة',
+  'education': 'التعليم',
+  'skills': 'المهارات',
+  'benefits': 'المزايا',
+  'company_info': 'معلومات الشركة',
+  'contact_info': 'معلومات الاتصال',
+  'get_directions': 'الحصول على الاتجاهات',
+  'check_in_now': 'تسجيل الدخول الآن',
+  'check_out': 'تسجيل الخروج',
+  'view_on_map': 'عرض على الخريطة',
+
+  // Job Status
+  'pending': 'قيد الانتظار',
+  'approved': 'موافق عليه',
+  'rejected': 'مرفوض',
+  'in_progress': 'قيد التنفيذ',
+  'completed': 'مكتمل',
+  'cancelled': 'ملغى',
+
+  // Profile
+  'personal_info': 'المعلومات الشخصية',
+  'edit_profile': 'تعديل الملف الشخصي',
+  'change_password': 'تغيير كلمة المرور',
+  'language': 'اللغة',
+  'notification_settings': 'إعدادات الإشعارات',
+  'privacy_policy': 'سياسة الخصوصية',
+  'terms_conditions': 'الشروط والأحكام',
+  'help_support': 'المساعدة والدعم',
+  'about_us': 'من نحن',
+  'rate_app': 'تقييم التطبيق',
+  'share_app': 'مشاركة التطبيق',
+  'logout': 'تسجيل الخروج',
+
+  // Personal Info
+  'first_name': 'الاسم الأول',
+  'last_name': 'اسم العائلة',
+  'full_name': 'الاسم الكامل',
+  'date_of_birth': 'تاريخ الميلاد',
+  'gender': 'الجنس',
+  'male': 'ذكر',
+  'female': 'أنثى',
+  'other': 'آخر',
+  'address': 'العنوان',
+  'city': 'المدينة',
+  'state': 'الولاية',
+  'country': 'البلد',
+  'zip_code': 'الرمز البريدي',
+  'bio': 'السيرة الذاتية',
+  'profile_photo': 'صورة الملف الشخصي',
+  'upload_photo': 'تحميل صورة',
+  'change_photo': 'تغيير الصورة',
+  'remove_photo': 'إزالة الصورة',
+
+  // Job Preferences
+  'job_preferences': 'تفضيلات الوظيفة',
+  'preferred_job_type': 'نوع الوظيفة المفضل',
+  'preferred_location': 'الموقع المفضل',
+  'expected_salary': 'الراتب المتوقع',
+  'availability': 'التوفر',
+  'work_experience': 'خبرة العمل',
+
+  // Attendance
+  'attendance': 'الحضور',
+  'check_in': 'تسجيل الدخول',
+  'check_in_time': 'وقت تسجيل الدخول',
+  'check_out_time': 'وقت تسجيل الخروج',
+  'total_hours': 'إجمالي الساعات',
+  'attendance_history': 'سجل الحضور',
+
+  // Inbox & Chat
+  'messages': 'الرسائل',
+  'new_message': 'رسالة جديدة',
+  'type_message': 'اكتب رسالة...',
+  'send_message': 'إرسال',
+  'no_messages': 'لا توجد رسائل بعد',
+  'online': 'متصل',
+  'offline': 'غير متصل',
+  'typing': 'يكتب...',
+
+  // Notifications
+  'no_notifications': 'لا توجد إشعارات',
+  'mark_as_read': 'وضع علامة كمقروء',
+  'mark_all_as_read': 'وضع علامة على الكل كمقروء',
+  'clear_all': 'مسح الكل',
+
+  // Business Owner
+  'dashboard': 'لوحة التحكم',
+  'post_job': 'نشر وظيفة',
+  'manage_jobs': 'إدارة الوظائف',
+  'applicants': 'المتقدمون',
+  'employees': 'الموظفون',
+  'reviews': 'التقييمات',
+  'analytics': 'التحليلات',
+  'business_profile': 'الملف التجاري',
+  'business_name': 'اسم العمل',
+  'business_type': 'نوع العمل',
+  'business_description': 'وصف العمل',
+  'business_address': 'عنوان العمل',
+  'business_phone': 'هاتف العمل',
+  'business_email': 'بريد العمل الإلكتروني',
+  'business_website': 'موقع العمل الإلكتروني',
+
+  // Statistics
+  'total_jobs': 'إجمالي الوظائف',
+  'total_applicants': 'إجمالي المتقدمين',
+  'total_employees': 'إجمالي الموظفين',
+  'total_reviews': 'إجمالي التقييمات',
+  'average_rating': 'متوسط التقييم',
+
+  // Reviews
+  'rating': 'التقييم',
+  'write_review': 'كتابة تقييم',
+  'submit_review': 'إرسال التقييم',
+  'no_reviews': 'لا توجد تقييمات بعد',
+
+  // Filters
+  'sort_by': 'ترتيب حسب',
+  'job_categories': 'فئات الوظائف',
+  'pay_range': 'نطاق الراتب',
+  'distance': 'المسافة',
+  'date_range': 'نطاق التاريخ',
+  'shift_duration': 'مدة الوردية',
+  'newest': 'الأحدث',
+  'oldest': 'الأقدم',
+  'highest_pay': 'أعلى راتب',
+  'lowest_pay': 'أقل راتب',
+  'nearest': 'الأقرب',
+
+  // Time
+  'today': 'اليوم',
+  'yesterday': 'أمس',
+  'this_week': 'هذا الأسبوع',
+  'this_month': 'هذا الشهر',
+  'last_month': 'الشهر الماضي',
+  'custom': 'مخصص',
+  'start_date': 'تاريخ البدء',
+  'end_date': 'تاريخ الانتهاء',
+
+  // Validation Messages
+  'field_required': 'هذا الحقل مطلوب',
+  'invalid_email': 'عنوان بريد إلكتروني غير صالح',
+  'invalid_phone': 'رقم هاتف غير صالح',
+  'password_too_short': 'يجب أن تكون كلمة المرور 8 أحرف على الأقل',
+  'passwords_not_match': 'كلمات المرور غير متطابقة',
+  'invalid_otp': 'OTP غير صالح',
+
+  // Error Messages
+  'something_went_wrong': 'حدث خطأ ما',
+  'no_internet_connection': 'لا يوجد اتصال بالإنترنت',
+  'server_error': 'خطأ في الخادم',
+  'not_found': 'غير موجود',
+  'unauthorized': 'غير مصرح',
+  'forbidden': 'محظور',
+
+  // Success Messages
+  'profile_updated': 'تم تحديث الملف الشخصي بنجاح',
+  'job_applied': 'تم التقديم على الوظيفة بنجاح',
+  'job_saved': 'تم حفظ الوظيفة بنجاح',
+  'message_sent': 'تم إرسال الرسالة بنجاح',
+  'review_submitted': 'تم إرسال التقييم بنجاح',
+  'password_changed': 'تم تغيير كلمة المرور بنجاح',
+};

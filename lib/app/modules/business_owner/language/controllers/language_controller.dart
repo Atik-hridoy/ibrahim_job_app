@@ -1,49 +1,35 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import '../../../../localization/locale_service.dart';
+import '../../../../localization/translation_keys.dart';
 
 class LanguageController extends GetxController {
-  final selectedLanguage = 'English'.obs;
+  final LocaleService localeService = Get.find();
+  
+  final selectedLanguage = Rx<LocaleModel?>(null);
 
-  final languages = [
-    {
-      'code': 'en',
-      'name': 'English',
-      'nativeName': 'English',
-      'flag': '🇺🇸',
-    },
-    {
-      'code': 'ar',
-      'name': 'Arabic',
-      'nativeName': 'العربية',
-      'flag': '🇦🇪',
-    },
-    {
-      'code': 'ru',
-      'name': 'Russian',
-      'nativeName': 'Русский',
-      'flag': '🇷🇺',
-    },
-    {
-      'code': 'he',
-      'name': 'Hebrew',
-      'nativeName': 'עברית',
-      'flag': '🇮🇱',
-    },
-  ];
-
-  void selectLanguage(String languageName) {
-    selectedLanguage.value = languageName;
+  @override
+  void onInit() {
+    super.onInit();
+    selectedLanguage.value = localeService.currentLocaleModel;
   }
 
-  void savePreference() {
-    Get.snackbar(
-      'Success',
-      'Language preference saved: ${selectedLanguage.value}',
-      snackPosition: SnackPosition.BOTTOM,
-      backgroundColor: const Color(0xFF10B981),
-      colorText: Colors.white,
-    );
-    Get.back();
+  void selectLanguage(LocaleModel language) {
+    selectedLanguage.value = language;
+  }
+
+  Future<void> savePreference() async {
+    if (selectedLanguage.value != null) {
+      await localeService.changeLocaleByModel(selectedLanguage.value!);
+      Get.snackbar(
+        TranslationKeys.success.tr,
+        '${TranslationKeys.language.tr}: ${selectedLanguage.value!.nativeName}',
+        snackPosition: SnackPosition.BOTTOM,
+        backgroundColor: const Color(0xFF10B981),
+        colorText: Colors.white,
+      );
+      Get.back();
+    }
   }
 
   void onBack() {
