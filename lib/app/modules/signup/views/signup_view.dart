@@ -66,7 +66,7 @@ class SignupView extends GetView<SignupController> {
                   const SizedBox(height: 8),
                   // Subtitle
                   Text(
-                    'join_workconnect_and_start_earning'.tr,
+                    'join_work_connect_and_start_earning'.tr,
                     style: TextStyle(
                       color: Color(0xFF697282),
                       fontSize: 16,

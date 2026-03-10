@@ -36,7 +36,7 @@ class OtpView extends GetView<OtpController> {
                   width: 40,
                   height: 40,
                   decoration: ShapeDecoration(
-                    color: Colors.white.withOpacity(0.1),
+                    color: Colors.white.withValues(alpha: 0.1),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(41073000),
                     ),

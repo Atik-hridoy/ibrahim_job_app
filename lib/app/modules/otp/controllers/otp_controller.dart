@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:job_app_by_ibrahim/app/config/api/api_enpoint.dart';
+import 'package:job_app_by_ibrahim/app/core/service/api/api_service.dart';
+import 'package:job_app_by_ibrahim/app/core/utils/log/app_log.dart';
 import 'dart:async';
 import '../../../routes/app_pages.dart';
 
@@ -18,7 +21,8 @@ class OtpController extends GetxController {
   final resendTimer = 56.obs;
   Timer? _timer;
   final source = 'auth'.obs; // 'auth' for sign in, 'signup' for sign up
-  final role = ''.obs; // User role from signup
+  final role = ''.obs;
+  final email = ''.obs;
 
   @override
   void onInit() {
@@ -31,6 +35,7 @@ class OtpController extends GetxController {
       if (Get.arguments['role'] != null) {
         role.value = Get.arguments['role'];
       }
+      email.value = Get.arguments['email'] ?? '';
     }
     // Debug: Print received values
     print('OTP Controller - Source: ${source.value}, Role: ${role.value}');
@@ -77,7 +82,7 @@ class OtpController extends GetxController {
     }
   }
 
-  void verifyOtp() {
+  Future<void>verifyOtp() async{
     String otp = otpControllers.map((c) => c.text).join();
     
     if (otp.length != 6) {
@@ -90,31 +95,57 @@ class OtpController extends GetxController {
     }
 
     isLoading.value = true;
-    // Simulate API call
-    Future.delayed(const Duration(seconds: 1), () {
-      isLoading.value = false;
-      
-      // Debug: Print navigation decision
-      print('Verifying OTP - Source: ${source.value}, Role: ${role.value}');
-      
-      // Navigate based on source
-      if (source.value == 'signup') {
-        // For signup, navigate based on role
-        if (role.value == 'job_seeker') {
-          print('Navigating to DOCUMENT_UPLOAD (3 fields)');
-          // Job seeker goes to document upload with certificate (3 fields)
-          Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
-        } else {
-          print('Navigating to BUSINESS_DOCUMENT_UPLOAD (2 fields)');
-          // Business owner goes to document upload without certificate (2 fields)
-          Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+    try{
+      Map<String,dynamic> body = {
+        "email" : email.value.trim(),
+        "oneTimeCode" : otp,
+      };
+
+      var response = await ApiService.post(ApiEndPoint.onTimeOtp,body: body);
+      if(response.isSuccess){
+        appLog("Otp Verified Successfully",source: "OTP");
+        if(source.value == 'signup'){
+          if(role.value == 'job_seeker' || role.value == 'EMPLOYEE'){
+            Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
+          }else{
+            Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+          }
         }
-      } else {
-        print('Navigating to JOB_SEEKER_HOME');
-        // For sign in, navigate to job seeker home
+      }else{
         Get.offAllNamed(Routes.JOB_SEEKER_HOME);
       }
-    });
+    }
+    catch(e){
+      appLog(e.toString(), source: "OTP Error");
+      Get.snackbar('Error', 'Verification failed', snackPosition: SnackPosition.BOTTOM);
+    }finally{
+      isLoading.value = false;
+    }
+    // Simulate API call
+    // Future.delayed(const Duration(seconds: 1), () {
+    //   isLoading.value = false;
+    //
+    //   // Debug: Print navigation decision
+    //   debugPrint('Verifying OTP - Source: ${source.value}, Role: ${role.value}');
+    //
+    //   // Navigate based on source
+    //   if (source.value == 'signup') {
+    //     // For signup, navigate based on role
+    //     if (role.value == 'job_seeker') {
+    //       debugPrint('Navigating to DOCUMENT_UPLOAD (3 fields)');
+    //       // Job seeker goes to document upload with certificate (3 fields)
+    //       Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
+    //     } else {
+    //       debugPrint('Navigating to BUSINESS_DOCUMENT_UPLOAD (2 fields)');
+    //       // Business owner goes to document upload without certificate (2 fields)
+    //       Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+    //     }
+    //   } else {
+    //     debugPrint('Navigating to JOB_SEEKER_HOME');
+    //     // For sign in, navigate to job seeker home
+    //     Get.offAllNamed(Routes.JOB_SEEKER_HOME);
+    //   }
+    // });
   }
 
   void resendOtp() {
