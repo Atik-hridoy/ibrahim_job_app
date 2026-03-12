@@ -102,18 +102,42 @@ class OtpController extends GetxController {
       };
 
       var response = await ApiService.post(ApiEndPoint.onTimeOtp,body: body);
-      if(response.isSuccess){
-        appLog("Otp Verified Successfully",source: "OTP");
-        if(source.value == 'signup'){
-          if(role.value == 'job_seeker' || role.value == 'EMPLOYEE'){
-            Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
-          }else{
-            Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+      if(response.isSuccess) {
+        appLog("Otp Verified Successfully", source: "OTP");
+
+
+        // final userData = response.data['data']['user'];
+        // final userId = userData['_id'];
+
+        final responseData = response.data['data'];
+
+        if (responseData != null && responseData['user'] != null) {
+          final userData = responseData['user'];
+          final userId = userData['_id'];
+          if (source.value == 'signup') {
+            // if(role.value == 'job_seeker' || role.value == 'EMPLOYEE'){
+            //   Get.offAllNamed(Routes.DOCUMENT_UPLOAD);
+            // }else{
+            //   Get.offAllNamed(Routes.BUSINESS_DOCUMENT_UPLOAD);
+            // }
+            // if (role.value == 'job_seeker' || role.value == 'EMPLOYEE') {
+            //   Get.offAllNamed(Routes.DOCUMENT_UPLOAD, arguments: userId);
+            // }
+            if (role.value == 'job_seeker' || role.value == 'EMPLOYEE') {
+              Get.offAllNamed(
+                  Routes.DOCUMENT_UPLOAD,
+                  arguments: {'userId': userId} // এখানে ম্যাপ হিসেবে পাঠাচ্ছেন
+              );
+            }
+            else {
+              Get.offAllNamed(Routes.HOME);
+            }
           }
         }
-      }else{
-        Get.offAllNamed(Routes.JOB_SEEKER_HOME);
       }
+      //     else{
+      //   Get.offAllNamed(Routes.JOB_SEEKER_HOME);
+      // }
     }
     catch(e){
       appLog(e.toString(), source: "OTP Error");

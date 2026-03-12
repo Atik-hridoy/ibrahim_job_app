@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import '../../../core/service/storage/storage_service.dart';
 import '../controllers/auth_controller.dart';
+import '../controllers/auth_service.dart';
 import '../widgets/auth_header.dart';
 import '../widgets/phone_input.dart';
 import '../widgets/continue_button.dart';
@@ -44,6 +46,10 @@ class AuthView extends GetView<AuthController> {
                   const SizedBox(height: 12),
                   TextButton(
                     onPressed: () {
+                      // final authService = Get.find<AuthService>();
+                      // authService.setToken("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NzIwNDIwNzJiYjg0MmYxNDA3M2M4MiIsInJvbGUiOiJFTVBMT1lFRSIsImVtYWlsIjoieGlnb2ppOTM0MUBkcmV0bmFyLmNvbSIsImlhdCI6MTc3MzExOTAzNywiZXhwIjoxODA0NjU1MDM3fQ.ybN5ACpoLJDO9WMyeGY3k0U1Nj5xribOo4rRJEZ_S1k");
+                      String myToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NzIwNDIwNzJiYjg0MmYxNDA3M2M4MiIsInJvbGUiOiJFTVBMT1lFRSIsImVtYWlsIjoieGlnb2ppOTM0MUBkcmV0bmFyLmNvbSIsImlhdCI6MTc3MzExOTAzNywiZXhwIjoxODA0NjU1MDM3fQ.ybN5ACpoLJDO9WMyeGY3k0U1Nj5xribOo4rRJEZ_S1k";
+                      LocalStorage.token = myToken;
                       Get.toNamed('/job-seeker-home');
                     },
                     child: Text(

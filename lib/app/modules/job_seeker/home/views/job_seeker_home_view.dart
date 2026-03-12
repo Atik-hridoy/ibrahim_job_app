@@ -51,10 +51,15 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                                   Get.offNamed(Routes.JOB_SEEKER_PROFILE),
                             ),
                             const SizedBox(height: 20),
-                            BalanceCard(
-                              onBalanceTap: () {
-                                Get.toNamed(Routes.JOB_SEEKER_WALLET);
-                              },
+                            Obx(() {
+                              final balanceAmount = controller.employData.value?.data?.wallet?.totalEarnings ?? 0;
+                             return BalanceCard(
+                               balance: balanceAmount.toString(),
+                                onBalanceTap: () {
+                                  Get.toNamed(Routes.JOB_SEEKER_WALLET);
+                                },
+                              );
+                            }
                             ),
                           ],
                         ),
@@ -63,13 +68,19 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                         left: 23,
                         right: 23,
                         bottom: -66,
-                        child: StatsRow(
-                          onEarningsTap: () {
-                            print('Earnings tapped');
-                          },
-                          onJobsCompletedTap: () {
-                            print('Jobs completed tapped');
-                          },
+                        child: Obx(() {
+                          final todayData = controller.employData.value?.data?.today;
+                          return StatsRow(
+                            todayEarnings: "${todayData?.earning ?? 0}",
+                            totalJobsCompleted: "${todayData?.completedJobs ?? 0}",
+                            onEarningsTap: () {
+                              debugPrint('Earnings tapped');
+                            },
+                            onJobsCompletedTap: () {
+                              debugPrint('Jobs completed tapped');
+                            },
+                          );
+                        }
                         ),
                       ),
                     ],
@@ -82,10 +93,10 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                       children: [
                         FindJobsSection(
                           onFindJobsTap: () {
-                            print('Find jobs tapped');
+                            debugPrint('Find jobs tapped');
                           },
                           onSearchTap: () {
-                            print('Search tapped');
+                            debugPrint('Search tapped');
                           },
                         ),
                         const SizedBox(height: 24),
@@ -102,7 +113,7 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                         const SizedBox(height: 16),
                         CategoryGrid(
                           onCategoryTap: (category) {
-                            print('Category tapped: $category');
+                            debugPrint('Category tapped: $category');
                           },
                         ),
                         const SizedBox(height: 24),
@@ -121,7 +132,7 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                             ),
                             TextButton(
                               onPressed: () {
-                                print('See all tapped');
+                                debugPrint('See all tapped');
                               },
                               child: const Text(
                                 'See All',
@@ -138,25 +149,54 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
                           ],
                         ),
                         const SizedBox(height: 16),
-                        JobCard(
-                          title: 'Event Waiter',
-                          company: 'Grand Hotel',
-                          price: '\$60',
-                          time: '6:00 PM - 10:00 PM',
-                          onTap: () {
-                            print('Job card 1 tapped');
-                          },
-                        ),
-                        const SizedBox(height: 12),
-                        JobCard(
-                          title: 'Event Waiter',
-                          company: 'Grand Hotel',
-                          price: '\$60',
-                          time: '6:00 PM - 10:00 PM',
-                          onTap: () {
-                            print('Job card 2 tapped');
-                          },
-                        ),
+                        // JobCard(
+                        //   title: 'Event Waiter',
+                        //   company: 'Grand Hotel',
+                        //   price: '\$60',
+                        //   time: '6:00 PM - 10:00 PM',
+                        //   onTap: () {
+                        //     debugPrint('Job card 1 tapped');
+                        //   },
+                        // ),
+                        // const SizedBox(height: 12),
+                        // JobCard(
+                        //   title: 'Event Waiter',
+                        //   company: 'Grand Hotel',
+                        //   price: '\$60',
+                        //   time: '6:00 PM - 10:00 PM',
+                        //   onTap: () {
+                        //     debugPrint('Job card 2 tapped');
+                        //   },
+                        // ),
+                        Obx(() {
+                          if (controller.isLoading.value) {
+                            return const Center(child: CircularProgressIndicator());
+                          }
+                          final jobs = controller.todayJobsList.value?.data?.data ?? [];
+                          if (jobs.isEmpty) {
+                            return const Center(child: Text("No jobs available for today"));
+                          }
+                          return ListView.builder(
+                            shrinkWrap: true,
+                            physics: const NeverScrollableScrollPhysics(),
+                            itemCount: jobs.length,
+                            itemBuilder: (context, index) {
+                              final job = jobs[index];
+                              return Padding(
+                                padding: const EdgeInsets.only(bottom: 12),
+                                child: JobCard(
+                                  title: job.title ?? 'No Title',
+                                  company: job.category ?? 'N/A',
+                                  price: '\$${job.budget ?? 0}',
+                                  time: '${job.schedule?.startTime ?? ""} - ${job.schedule?.endTime ?? ""}',
+                                  onTap: () {
+                                    // Get.toNamed(Routes.JOB_DETAILS, arguments: job.sId);
+                                  },
+                                ),
+                              );
+                            },
+                          );
+                        }),
                       ],
                     ),
                   ),
@@ -174,7 +214,7 @@ class JobSeekerHomeView extends GetView<JobSeekerHomeController> {
               currentIndex: 0,
               onHomeTap: () {
                 // Handle home tap
-                print('Home tapped');
+                debugPrint('Home tapped');
               },
               onBrowseJobsTap: () {
                 Get.offNamed(Routes.JOB_SEEKER_BROWSE_JOBS);

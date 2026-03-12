@@ -3,11 +3,15 @@ import 'package:flutter/material.dart';
 class StatsRow extends StatelessWidget {
   final VoidCallback? onEarningsTap;
   final VoidCallback? onJobsCompletedTap;
+  final String todayEarnings;
+  final String totalJobsCompleted;
 
   const StatsRow({
     super.key,
     this.onEarningsTap,
     this.onJobsCompletedTap,
+    this.todayEarnings = '0.00',
+    this.totalJobsCompleted = '0',
   });
 
   @override
@@ -35,14 +39,14 @@ class StatsRow extends StatelessWidget {
                     ),
                   ],
                 ),
-                child: const Column(
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     // 1st row: icon
-                    _StatIcon(icon: Icons.attach_money),
-                    SizedBox(height: 6),
+                    const _StatIcon(icon: Icons.attach_money),
+                    const SizedBox(height: 6),
                     // 2nd row: label
-                    Text(
+                    const Text(
                       "Today's Earnings",
                       style: TextStyle(
                         color: Color(0xFF4A5565),
@@ -54,8 +58,8 @@ class StatsRow extends StatelessWidget {
                     ),
                     // 3rd row: amount
                     Text(
-                      '\$0.00',
-                      style: TextStyle(
+                      '\$$todayEarnings',
+                      style: const TextStyle(
                         color: Color(0xFF101828),
                         fontSize: 24,
                         fontFamily: 'Arial',
@@ -88,14 +92,14 @@ class StatsRow extends StatelessWidget {
                     ),
                   ],
                 ),
-                child: const Column(
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     // 1st row: icon
-                    _StatIcon(icon: Icons.badge_outlined),
-                    SizedBox(height: 6),
+                    const _StatIcon(icon: Icons.badge_outlined),
+                    const SizedBox(height: 6),
                     // 2nd row: label
-                    Text(
+                    const Text(
                       'Job Completed',
                       style: TextStyle(
                         color: Color(0xFF4A5565),
@@ -107,8 +111,8 @@ class StatsRow extends StatelessWidget {
                     ),
                     // 3rd row: amount
                     Text(
-                      '12',
-                      style: TextStyle(
+                      totalJobsCompleted,
+                      style: const TextStyle(
                         color: Color(0xFF101828),
                         fontSize: 24,
                         fontFamily: 'Arial',

@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 
 class BalanceCard extends StatelessWidget {
   final VoidCallback? onBalanceTap;
+  final String balance;
 
   const BalanceCard({
     super.key,
     this.onBalanceTap,
+    this.balance = '0.00',
   });
 
   @override
@@ -16,7 +18,7 @@ class BalanceCard extends StatelessWidget {
         width: double.infinity,
         padding: const EdgeInsets.all(20),
         decoration: BoxDecoration(
-          color: Colors.white.withOpacity(0.1),
+          color: Colors.white.withValues(alpha: 0.1),
           border: Border.all(
             color: const Color(0x33FFFEFE),
             width: 1.22,
@@ -26,11 +28,11 @@ class BalanceCard extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            const Column(
+            Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                const Text(
                   'Available Balance',
                   style: TextStyle(
                     color: Color(0xFFDAEAFE),
@@ -40,10 +42,10 @@ class BalanceCard extends StatelessWidget {
                     height: 1.33,
                   ),
                 ),
-                SizedBox(height: 4),
+                const SizedBox(height: 4),
                 Text(
-                  '\$120.50',
-                  style: TextStyle(
+                  '\$$balance',
+                  style: const TextStyle(
                     color: Colors.white,
                     fontSize: 30,
                     fontFamily: 'Arial',

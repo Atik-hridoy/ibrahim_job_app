@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:job_app_by_ibrahim/app/config/api/api_enpoint.dart';
 
 class CategoryCard extends StatelessWidget {
-  final IconData icon;
+  final String? imageUrl;
   final String label;
   final bool isSelected;
   final VoidCallback onTap;
 
   const CategoryCard({
     super.key,
-    required this.icon,
+    this.imageUrl,
     required this.label,
     required this.isSelected,
     required this.onTap,
@@ -31,11 +32,14 @@ class CategoryCard extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(
-              icon,
-              size: 32,
-              color: isSelected ? const Color(0xFF4267F5) : Colors.black54,
-            ),
+            imageUrl != null && imageUrl!.isNotEmpty
+                ? Image.network(
+              "${ApiEndPoint.appImagUrl}$imageUrl",
+              height: 50,
+              width: 50,
+              fit: BoxFit.cover,
+            )
+                : const Icon(Icons.work_outline, size: 40),
             const SizedBox(height: 12),
             Text(
               label,
